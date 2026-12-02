@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-01T12:53:33Z",
+  "updated": "2026-12-02T01:40:55Z",
   "inflation": {
-    "yoyPct": 3.4,
-    "asOf": "2026-09",
-    "indexLevel": 143.2,
-    "indexAsOf": "2026-09",
+    "yoyPct": 3.6,
+    "asOf": "2026-10",
+    "indexLevel": 143.6,
+    "indexAsOf": "2026-10",
     "source": "SSB tabell 14700 (totalindeks)",
     "indexSource": "SSB tabell 14700 (2025=100), kjedet til 2015=100 med snittet av 03013 for 2025"
   },
@@ -15,7 +15,7 @@
   },
   "policyRate": {
     "pct": 4.5,
-    "asOf": "2026-10-29",
+    "asOf": "2026-11-30",
     "source": "Norges Bank"
   }
 }
