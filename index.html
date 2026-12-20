@@ -1025,6 +1025,23 @@ document.head.appendChild(s);
 }
 if(location.hash==='#ingrid')window.addEventListener('load',visIngrid);
 
+/* ═══ DISCO (egg 8, 2026-12-20): type «disco» or open evers.no/#disco. The party lives in /disco-egg.js
+   and loads on demand. The AudioContext is made here, inside the key press, because browsers only
+   play sound that the visitor started; #disco gets a sound button instead. ═══ */
+var discoLoading=false;
+function visDisco(fromKey){
+var ac=null;
+if(fromKey&&!(window.discoEgg&&window.discoEgg.on())){try{var AC=window.AudioContext||window.webkitAudioContext;if(AC){ac=new AC();if(ac.state==='suspended')ac.resume();}}catch(e){ac=null}}
+if(window.discoEgg){window.discoEgg.toggle(ac);return;}
+if(discoLoading){if(ac){try{ac.close()}catch(e){}}return;}
+discoLoading=true;
+var s=document.createElement('script');s.src='/disco-egg.js?v=1';
+s.onload=function(){discoLoading=false;if(window.discoEgg)window.discoEgg.toggle(ac);};
+s.onerror=function(){discoLoading=false;if(ac){try{ac.close()}catch(e){}}};
+document.head.appendChild(s);
+}
+if(location.hash==='#disco')window.addEventListener('load',function(){visDisco(false)});
+
 /* ═══ ALL EASTER EGG TRIGGERS – SINGLE LISTENER ═══ */
 (function(){
 if('ontouchstart' in window||navigator.maxTouchPoints>0)return;
@@ -1085,6 +1102,12 @@ window.open('/hq/','_blank');
 if(!triggered&&buf.includes('ingrid')){
 triggered=true;
 visIngrid();
+}
+
+/* DISCO (egg 8): typing it again ends the party */
+if(!triggered&&buf.includes('disco')){
+triggered=true;
+visDisco(true);
 }
 
 buf='';
@@ -1401,6 +1424,7 @@ var EGGS=[
 {id:'viking',name:'Vikingen',no:'Forfedre med langskip.',en:'Ancestors with longships.'},
 {id:'penger',name:'Pengeregnet',no:'Det alt sammen handler om. På norsk.',en:'What it is all about. In Norwegian.'},
 {id:'tangen',name:'Tangen',no:'En viss oljefondssjef. Etternavnet.',en:'A certain sovereign wealth fund CEO. Last name.'},
+{id:'disco',name:'Discoen',no:'Der alle danset på syttitallet. Fem bokstaver.',en:'Where everyone danced in the seventies. Five letters.'},
 ];
 var WORDS=[['prince','prins'],['prins','prins'],['waffle','waffle'],['vaffel','waffle'],['thesis','thesis'],['viking','viking'],['penger','penger'],['tangen','tangen'],['run','run']];
 var found={};
@@ -1425,6 +1449,8 @@ if(pulse){badge.classList.remove('egg-pulse');void badge.offsetWidth;badge.class
 function foundEgg(id){if(found[id])return;found[id]=1;save();update(true);if(!pop.hidden)render();}
 /* medieval-modus = prins-egget, uansett inngang (skriving eller trippelklikk) */
 if(window.MutationObserver){new MutationObserver(function(){if(document.documentElement.getAttribute('data-theme')==='medieval')foundEgg('prins');}).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});}
+/* disco mode = the disco egg, however it started (typed or #disco) */
+if(window.MutationObserver){new MutationObserver(function(){if(document.documentElement.hasAttribute('data-disco'))foundEgg('disco');}).observe(document.documentElement,{attributes:true,attributeFilter:['data-disco']});}
 /* ord-eggene: egen rullende buffer, samme deteksjon som triggerne (includes) */
 var b='';
 document.addEventListener('keydown',function(e){
