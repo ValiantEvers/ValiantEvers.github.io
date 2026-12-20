@@ -85,6 +85,14 @@ CORS/Origin låst til evers.no.
 
 **Egen trafikk:** åpne `https://www.evers.no/?nostats` én gang i hver nettleser du
 bruker (lagres i localStorage `ve-nostats`). `?stats=on` slår måling på igjen.
+Fra 2026-12-20 gjelder det også web-vitals på forsiden, og automatiserte nettlesere
+(`navigator.webdriver`) måles heller ikke der. **Eldre hastighetstall og «Baseline» har
+med egen trafikk og egne tester**, så de kan ikke sammenlignes rett fram med nyere tall.
+
+**Sider utenfor dette repoet (fra 2026-12-20):** `/personligokonomi/` og
+`/pensjonskalkulator/` har snippeten i malen (`index.html` i kilden), og `/renteriket/` har
+sin egen utgave i spillet. Pensjonskalkulatoren teller ikke når den er innebygd hos andre.
+Undersidene til Renteriket, `/wc2026/` og `/cars/` teller ikke.
 
 **Merkede lenker:** `evers.no/?ref=linkedin` → vises under «?ref=-kilder».
 

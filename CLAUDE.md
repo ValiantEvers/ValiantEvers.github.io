@@ -107,7 +107,7 @@ Tastatur og nye funksjoner på forsiden (2026-10-17) som må leve side om side m
 
 ## Live integrations
 - Letterboxd via GitHub Actions. Strava FJERNET 2026-10-03 (API-et bak betalingsmur; kort, JS, CSS, workflow og strava.json ut)
-- Besøksmåler (2026-10-03): inline-script markert `<!-- besøksmåler -->` før `</body>` på de offentlige sidene → `finance-proxy` `/hit` (Analytics Engine `evers_hits`); privat oversikt på `/stats?k=…`. Ny offentlig side: kopier snippeten. Detaljer og personvern: `finance-proxy/README.md`
+- Besøksmåler (2026-10-03): inline-script markert `<!-- besøksmåler -->` før `</body>` på de offentlige sidene → `finance-proxy` `/hit` (Analytics Engine `evers_hits`); privat oversikt på `/stats?k=…`. Fra 2026-12-20 også på personligokonomi, pensjonskalkulatoren (ikke innebygd, `?embed=1`) og i Renteriket (bare selve spillet, ikke undersidene). `?nostats` stopper både besøksmåleren og web-vitals. Ny offentlig side: kopier snippeten. Detaljer og personvern: `finance-proxy/README.md`
 - Live finance bar: S&P 500 (Yahoo `^GSPC`), OSEBX (`OSEBX.OL` — NOT `^OSEAX`), EUR/NOK
 - Leaflet travel map with markers from compressed `/travel/` images. `Ctrl/⌘ + scroll` zoomer, vanlig scroll ruller siden; på berøring flytter to fingre kartet. CARTO-flisene har en nøkkel låst til evers.no, så kartet er grått på localhost — ikke en feil.
 

@@ -1,7 +1,8 @@
 # Pensjonskalkulator
 
 Norsk pensjonskalkulator for evers.no. Vite + React + Tailwind. Ingen backend, ingen
-tracking, ingen cookies — all beregning skjer i nettleseren.
+cookies — all beregning skjer i nettleseren. Siden teller sidevisninger (bare stien, aldri
+tallene i spørrestrengen), og ikke når den er innebygd (`?embed=1`).
 
 Deployes under `evers.no/pensjonskalkulator/`.
 
