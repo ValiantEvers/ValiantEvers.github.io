@@ -74,7 +74,10 @@ dialog or a keyboard shortcut on the homepage.
 - `wc2026`, `renteriket`, `cars` and `paul` are separate repos served under evers.no, not folders here.
 - `fra-null-til-investor/`, `2/` and `3/` are three parts of one series. All stay live.
 
-## Before you publish
+## Commits and publishing
+
+Commit messages in Norwegian, no `Co-Authored-By`. Nothing goes to `main` without a yes from Valiant. The rules for all his
+repos are in `../hub/REGLER.md`, which a cloud session with only this repo can't see.
 
 Review the diff, try the easter eggs, and check no, en and medieval if you changed text. Leave `CNAME`, `og-image.png` and
 `favicon.svg` alone unless asked.
