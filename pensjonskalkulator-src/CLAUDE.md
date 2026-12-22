@@ -21,8 +21,7 @@ Kilden er også publisert som eget offentlig repo:
 kanonisk for deploy** — den live siden bygger fra denne in-tree-kopien, ikke fra
 mirror-repoet. De to holdes manuelt i synk ved (~årlige) sats-/G-oppdateringer;
 eneste tilsiktede forskjell er at mirror-repoets `vite.config.ts` bygger til
-`dist/` (standalone) i stedet for `../pensjonskalkulator`. (De-drift til single
-source — submodule / cross-repo-trigger — er en mulig senere oppgave.)
+`dist/` (standalone) i stedet for `../pensjonskalkulator`.
 
 ## Deploy
 `.github/workflows/build-pensjonskalkulator.yml` bygger og committer
@@ -30,16 +29,13 @@ deploy-output ved push til main når noe under `pensjonskalkulator-src/` endres.
 Workflow's auto-commit har `[skip ci]` så den ikke trigger seg selv. Krever
 "Read and write permissions" i Settings → Actions → General.
 
-Workflow trigger IKKE på sin egen opprettelses-commit (GitHub-quirk) — første
-gangs deploy ble committet manuelt i workflow-commiten.
-
-## Språk (fra 2026-11-18)
+## Språk
 - All synlig tekst ligger i `src/lib/i18n.tsx`, norsk (`no`) og engelsk (`en`). **Ny eller endret
   tekst skal inn i begge**; TypeScript feller en nøkkel som mangler i `en`. Velges med `?lang=en`
   eller `ve-lang` i localStorage (samme nøkkel som evers.no; alt annet enn `en` gir norsk, også
   de fryste fr/de/ja).
 - `useUrlState` beholder `lang` og `embed` når lenken skrives på nytt. Fjern ikke det.
-- «Kopier lenke» (`DelLenke.tsx`, fra 2026-11-18) bygger lenken med `delbarLenke` fra inndataene, ikke fra
+- «Kopier lenke» (`DelLenke.tsx`) bygger lenken med `delbarLenke` fra inndataene, ikke fra
   adresselinja: den skrives med 200 ms forsinkelse. Live makroverdier (inflasjon, lønnsvekst) holdes utenfor
   lenken med vilje, som i adresselinja, så mottakeren får ferske tall for det avsenderen ikke har endret.
 - **Innbygging (`?embed=1`, `src/lib/embed.ts`):** andre nettsteder kan ha kalkulatoren i en iframe.
@@ -85,11 +81,11 @@ gangs deploy ble committet manuelt i workflow-commiten.
 
 ## Tone og design
 Match `personligokonomi/` — Fraunces (display) + Manrope (body), cream
-`#FAF6EF`, ink `#1A1A1A`, accent `#FF4E2F` (var `#FF5436` til 2026-10-18). Redaksjonelt,
+`#FAF6EF`, ink `#1A1A1A`, accent `#FF4E2F`. Redaksjonelt,
 rolig, ikke fintech-startup. Ingen utropstegn, ingen "AI-tonet" språk.
-Kontrast (2026-10-18): aksenten holder 3:1 mot krem og er for store tall og flater. Liten
+Kontrast: aksenten holder 3:1 mot krem og er for store tall og flater. Liten
 aksenttekst er `accent-ink` `#B03418`, og sekundærtekst er `muted` uten `/80`- eller `/70`-varianter.
-Rolige regler for krem-familien (2026-10-17): ingen glød-skyer, fargede skygger,
+Rolige regler for krem-familien: ingen glød-skyer, fargede skygger,
 sperrede versaler, inn-animasjoner eller lange tankestreker i synlig tekst. Se DESIGN.md
 § Typography, «Calm rules for the cream family» (i site-repoet).
 
