@@ -878,7 +878,7 @@ s.textContent=emojis[Math.floor(Math.random()*emojis.length)];
 s.style.animationDuration=(Math.random()*3+2)+'s';
 s.style.animationDelay=(Math.random()*2.5)+'s';
 document.body.appendChild(s);
-setTimeout(function(){s.remove()},7000);
+setTimeout(function(){s.remove()},8000); /* longest fall: 2.5 s delay + 5 s */
 }
 }
 buf='';
@@ -1011,7 +1011,7 @@ em.style.fontSize=(1.5+Math.random()*1.5)+'rem';
 em.style.animationDelay=(Math.random()*2.5)+'s';
 em.style.animationDuration=(2.5+Math.random()*2)+'s';
 document.body.appendChild(em);
-setTimeout(function(){em.remove()},6000);
+setTimeout(function(){em.remove()},7500); /* longest fall: 2.5 s delay + 4.5 s */
 }
 }
 
