@@ -867,7 +867,7 @@ buf='';
 haptic([40,20,40,20,80]);
 var emojis=['💰','💵','💶','💷','💸','🤑','💴','🏦','💳','🪙','💎','📈'];
 for(var i=0;i<100;i++){
-var s=document.createElement('div');
+let s=document.createElement('div');
 s.className='confetti-piece';
 s.style.left=Math.random()*100+'vw';
 s.style.top=-20+'px';
@@ -878,7 +878,7 @@ s.textContent=emojis[Math.floor(Math.random()*emojis.length)];
 s.style.animationDuration=(Math.random()*3+2)+'s';
 s.style.animationDelay=(Math.random()*2.5)+'s';
 document.body.appendChild(s);
-setTimeout(function(){s.remove()},7000);
+setTimeout(function(){s.remove()},8000); /* longest fall: 2.5 s delay + 5 s */
 }
 }
 buf='';
@@ -1003,7 +1003,7 @@ setTimeout(function(){ride.remove()},(dur+3)*1000);
 
 function emojiRain(emojis){
 for(var k=0;k<25;k++){
-var em=document.createElement('div');
+let em=document.createElement('div');
 em.className='mjod-emoji';
 em.textContent=emojis[Math.floor(Math.random()*emojis.length)];
 em.style.left=(Math.random()*95)+'vw';
@@ -1011,7 +1011,7 @@ em.style.fontSize=(1.5+Math.random()*1.5)+'rem';
 em.style.animationDelay=(Math.random()*2.5)+'s';
 em.style.animationDuration=(2.5+Math.random()*2)+'s';
 document.body.appendChild(em);
-setTimeout(function(){em.remove()},6000);
+setTimeout(function(){em.remove()},7500); /* longest fall: 2.5 s delay + 4.5 s */
 }
 }
 
