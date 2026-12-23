@@ -4,7 +4,7 @@
 //
 // Modellen bruker 2027-satser, lest i Stortingets skattevedtak for
 // inntektsåret 2027 og vedtaket om folketrygdavgifter (Innst. 3 S
-// (2026–2027) bokstav A, II og III, vedtatt 14.12.2026), og avstemt mot
+// (2026–2027) bokstav A, II og III, vedtatt 2026-12-14), og avstemt mot
 // Finansdepartementets tabell «Skattesatser 2027». Skattesystemet endres
 // årlig — oppdater konstantene med nytt statsbudsjett, og sjekk revidert
 // budsjett i juni: det endret pensjonsfradraget midt i 2026.

@@ -54,7 +54,7 @@ De viktigste antakelsene:
 ## Skattemodell
 
 Modellen i `src/lib/tax.ts` er kalibrert mot **2027-satser** (vedtatt av Stortinget
-14.12.2026; sjekk revidert budsjett i juni) og dekker:
+2026-12-14; sjekk revidert budsjett i juni) og dekker:
 
 - Alminnelig inntekt 22 % på pensjonsinntekt etter minstefradrag og personfradrag
 - Trygdeavgift 5,1 % på pensjon (vs 7,5 % på lønn), med 25 %-opptrappingsregel

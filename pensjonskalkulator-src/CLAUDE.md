@@ -47,7 +47,7 @@ Workflow's auto-commit har `[skip ci]` så den ikke trigger seg selv. Krever
 - **Real/nominell-konvensjon**: All compounding internt skjer i nominelle
   kroner. Deflatering til realkroner kun for visning og for skatteberegning.
 - **Skatt anvendes på REAL inntekt** (ikke nominell). Forutsetter at
-  skattebrakter justeres med inflasjon over tid. Å anvende 2026-brakter på
+  skattebrakter justeres med inflasjon over tid. Å anvende dagens brakter på
   2063-nominell inntekt ville dramatisk overestimere skatten (bracket creep).
 - **Hybrid annuitet**:
   - Folketrygd: naiv `balanse / delingstall / 12` (delingstall har innebakt
