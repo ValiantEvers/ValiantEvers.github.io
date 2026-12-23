@@ -867,7 +867,7 @@ buf='';
 haptic([40,20,40,20,80]);
 var emojis=['💰','💵','💶','💷','💸','🤑','💴','🏦','💳','🪙','💎','📈'];
 for(var i=0;i<100;i++){
-var s=document.createElement('div');
+let s=document.createElement('div');
 s.className='confetti-piece';
 s.style.left=Math.random()*100+'vw';
 s.style.top=-20+'px';
@@ -1003,7 +1003,7 @@ setTimeout(function(){ride.remove()},(dur+3)*1000);
 
 function emojiRain(emojis){
 for(var k=0;k<25;k++){
-var em=document.createElement('div');
+let em=document.createElement('div');
 em.className='mjod-emoji';
 em.textContent=emojis[Math.floor(Math.random()*emojis.length)];
 em.style.left=(Math.random()*95)+'vw';
