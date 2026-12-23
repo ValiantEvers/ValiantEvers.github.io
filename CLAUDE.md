@@ -20,7 +20,7 @@ Personal website for Valiant Evers. Vanilla HTML on GitHub Pages, custom domain 
 | `pensjonskalkulator/` | `pensjonskalkulator-src/`, which has its own `CLAUDE.md` |
 | `personligokonomi/` | The `personligokonomi` repo |
 | `RUNS` and `ANALYTICS` in `garmin/` | `scripts/build_garmin.py`. The prose analysis has numbers typed in, so rewrite it after a refresh |
-| `hq/` and `hub/` | Encrypted pages, published from outside this repo |
+| `hq/` | Encrypted page, published from outside this repo |
 
 `samtale_grid.json` in `formuessamtalen/` is computed offline: tax maths never runs in the browser.
 
@@ -40,8 +40,7 @@ The commit history can't be taken back, so write folder names and commit message
 - **Preparation pages for interviews and the like:** neutral folder names and messages («prep: oppdatert innhold»), never
   an employer's name, and no password that can be guessed from the context. Consider a private repo first.
 - **Unlisted pages** stay out of `sitemap.xml`, `robots.txt`, the eslint lists, the gallery and internal links:
-  `strategi.html`, `hq/`, `hub/`, `nb-watch/`, `prosjekter/finansielle-maler/`. Commits about `hq/` and `hub/` say only
-  «oppdatert intern side».
+  `strategi.html`, `hq/`, `nb-watch/`, `prosjekter/finansielle-maler/`. Commits about `hq/` say only «oppdatert intern side».
 - `strategi.html` shows its scoring in plain text. That risk is accepted (Valiant 2026-08-14); don't add more there.
 
 ## Easter eggs
