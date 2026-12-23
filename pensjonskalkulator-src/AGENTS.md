@@ -9,7 +9,8 @@ full katalog: [`../../INDEX.md`](../../INDEX.md)
 
 ## Ufravikelig — gjelder enhver agent
 
-- **Push aldri uten eksplisitt godkjenning fra Valiant.**
+- **Ingenting lander på `main` eller publiseres uten ja fra Valiant.** Er han ute, er det greit å pushe en
+  `claude/`-gren og åpne PR. Alle reglene: [`../../hub/REGLER.md`](../../hub/REGLER.md).
 - **Aldri `Co-Authored-By`-trailer i commits.** Commit-meldinger på norsk.
 - **Ikke foreslå omorganisering** av mappestrukturen under `projects/`. Den flate
   rota er et bevisst valg (vurdert og forkastet to ganger) — scripts, manifester
