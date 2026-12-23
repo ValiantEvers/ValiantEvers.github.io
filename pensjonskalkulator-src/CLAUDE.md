@@ -73,7 +73,7 @@ Workflow's auto-commit har `[skip ci]` så den ikke trigger seg selv. Krever
 
 ## Viktige filer
 - `src/pension-engine.ts` — all matematikk, isolert testbar
-- `src/lib/tax.ts` — norsk skattemodell (2026-satser)
+- `src/lib/tax.ts` — norsk skattemodell (2027-satser)
 - `src/lib/useUrlState.ts` — URL-state sync (delbarhet)
 - `src/sanity-test.mjs` — kjør `node src/sanity-test.mjs` for å verifisere
   at modellen ikke er regrert. Forventet output: brutto 24–34k, netto 22–30k
