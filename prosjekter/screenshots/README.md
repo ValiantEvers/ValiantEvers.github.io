@@ -9,6 +9,13 @@ Fra null til investor guides got captures that day.
 In `[data-theme="medieval"]` the screenshot is hidden and the card's emoji shows instead
 (the medieval theme has its own visual system — see `DESIGN.md`).
 
+## Hand-framed
+
+`renteriket` (1520×950, shown large on the homepage), `pensjonskalkulator`, `masteroppgave` and `klima` are framed by
+hand since 2026-12-24: a full page shrunk to a quarter only shows grey noise. The script skips them unless you name
+them. How: Renteriket with all missions solved, at noon, camera at (1950, 1010) in a 1240×775 window; the calculator
+and klima in a 520×325 window at the result and the stripes; the thesis cropped to the mediation figure.
+
 ## Regenerate
 
 Generated headlessly from the **live** evers.no apps (osebx/ and wc2026/ live in separate

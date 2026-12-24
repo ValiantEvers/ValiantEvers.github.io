@@ -272,10 +272,10 @@ var CSS=[
 '@keyframes discoShine{to{background-position:200% 0}}',
 '@keyframes discoGlow{0%,100%{box-shadow:0 0 70px 4px rgba(255,79,180,.3)}33%{box-shadow:0 0 70px 4px rgba(63,224,255,.3)}66%{box-shadow:0 0 70px 4px rgba(255,196,107,.28)}}',
 /* the page dances: dip on the beat, sway across two beats. Text blocks tilt less than cards. */
-'html[data-disco="party"] :is(.proj>li,.tl>li,.kt .row,.prose>article){--disco-tilt:.3deg}',
+'html[data-disco="party"] :is(.p3>li,.tl>li,.kt .row,.prose>article){--disco-tilt:.3deg}',
 'html[data-disco="party"] :is(.pers>article,.vid,.bk-book,.portrait){--disco-tilt:1.1deg}',
-'html[data-disco="party"] :is(.proj>li,.tl>li,.kt .row,.prose>article,.pers>article,.vid,.bk-book,.portrait){animation-name:discoSway;animation-duration:calc(var(--disco-beat) * 2);animation-timing-function:ease-in-out;animation-iteration-count:infinite;transform-origin:50% 100%}',
-'html[data-disco="party"] :is(.proj>li,.tl>li,.kt .row,.prose>article,.pers>article,.vid,.bk-book):nth-child(even){animation-name:discoSwayR}',
+'html[data-disco="party"] :is(.p3>li,.tl>li,.kt .row,.prose>article,.pers>article,.vid,.bk-book,.portrait){animation-name:discoSway;animation-duration:calc(var(--disco-beat) * 2);animation-timing-function:ease-in-out;animation-iteration-count:infinite;transform-origin:50% 100%}',
+'html[data-disco="party"] :is(.p3>li,.tl>li,.kt .row,.prose>article,.pers>article,.vid,.bk-book):nth-child(even){animation-name:discoSwayR}',
 'html[data-disco="party"] .portrait{animation-name:discoSway,discoGlow;animation-duration:calc(var(--disco-beat) * 2),calc(var(--disco-beat) * 24);animation-timing-function:ease-in-out,linear}',
 '@keyframes discoSway{0%,100%{transform:translateY(2px) rotate(calc(var(--disco-tilt) * -1))}25%,75%{transform:translateY(-3px) rotate(0deg)}50%{transform:translateY(2px) rotate(var(--disco-tilt))}}',
 '@keyframes discoSwayR{0%,100%{transform:translateY(2px) rotate(var(--disco-tilt))}25%,75%{transform:translateY(-3px) rotate(0deg)}50%{transform:translateY(2px) rotate(calc(var(--disco-tilt) * -1))}}',
@@ -376,13 +376,21 @@ function buildFacets(){
   }
 }
 
+/* The ball hangs midway between the name and the portrait, so it covers neither. */
+function ballSpot(){
+  var h=document.getElementById('heroHeadline'),p=document.querySelector('.portrait');
+  if(!h||!p)return Math.round(W*0.62);
+  var r=document.createRange();r.selectNodeContents(h);
+  return Math.round((r.getBoundingClientRect().right+p.getBoundingClientRect().left)/2);
+}
+
 function layout(){
   W=window.innerWidth;H=window.innerHeight;
   var wasSmall=small;small=W<=900;
   DPR=Math.min(window.devicePixelRatio||1,1.5);BDPR=Math.min(window.devicePixelRatio||1,2);
   FH=Math.round(clamp(H*0.11,52,112));
   if(small){BS=Math.round(clamp(W*0.2,64,96));BX=Math.round(W*0.42);BY=150;}
-  else{BS=Math.round(clamp(Math.min(W,H)*0.16,92,150));BX=Math.round(W*0.62);BY=Math.round(clamp(H*0.24,170,230));}
+  else{BS=Math.round(clamp(Math.min(W,H)*0.16,92,150));BX=ballSpot();BY=Math.round(clamp(H*0.24,170,230));}
   BSZ=Math.round(BS*2.7);DW=Math.max(W,H)*0.46;
   html.style.setProperty('--disco-floor',FH+'px');
   cv.width=Math.round(W*DPR);cv.height=Math.round(H*DPR);

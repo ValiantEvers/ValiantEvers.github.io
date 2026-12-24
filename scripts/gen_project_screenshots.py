@@ -67,6 +67,9 @@ def cover_to_target(img):
     return img.resize((TW, TH), Image.LANCZOS)
 
 
+# Framed by hand (see prosjekter/screenshots/README.md). Skipped unless named on the command line.
+HAND_FRAMED = {"renteriket", "pensjonskalkulator", "masteroppgave", "klima"}
+
 def main():
     with sync_playwright() as p:
         b = p.chromium.launch(channel="chrome", headless=True)
@@ -74,6 +77,8 @@ def main():
         base = os.environ.get("SHOT_BASE", "").rstrip("/")
         for t in TARGETS:
             if only and t["slug"] not in only:
+                continue
+            if not only and t["slug"] in HAND_FRAMED:
                 continue
             url = t["url"].replace("https://www.evers.no", base) if base else t["url"]
             pg = b.new_page(viewport={"width": 1440, "height": 900}, device_scale_factor=2)

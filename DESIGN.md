@@ -30,13 +30,13 @@ Chosen by Valiant on 2026-10-17 from the 2026-08-17 design lab (`projects/_desig
 | `--text` / `--text-2` / `--muted` | `#231f20` / `#4c4a47` / `#5f5d5a` | Ink; secondary text (≥ 7:1); hints (≥ 4.5:1) |
 | `--rule` / `--rule-strong` | `#d3d1cd` / `#231f20` | Hairlines; full-ink table rows (timeline) |
 | `--accent` / `--accent4` | `#0067db` / `#004eaa` | Line accent + section numbers / link text (≥ 4.5:1 on `--bg` and `--pale`) |
-| `--pale` | `#e7edf6` | The ONE pale field (Forskning) + palette selection |
+| `--pale` | `#e7edf6` | The ONE pale field (Om meg) + palette selection |
 | `--ground` / `--on-ground` | `#162b4b` / `#f7f6f4` | Navy footer, primary button, carousel pill |
 | `--font-display` | `= --font-serif` | Headings (medieval swaps it to Unifraktur) |
 
 **Type.** Newsreader for headings *and* body (19px, `opsz` 14; 17px on mobile). Hanken Grotesk only for UI and labels ≤ 15px (nav, buttons, metadata). Headings are weight 400 — hierarchy from size, not weight. Section labels are `01` (serif, accent) + label (sans 13px, no caps, no tracking).
 
-**Layout.** `.band` + `.wrap`: edge `max(20px, …)`, content 1200px, section rhythm `--sec` (72–136px). No cards, no shadows, no rounded corners on content: separation is hairline + air. Projects are numbered rows with real screenshots (`/prosjekter/screenshots/`); the timeline is full-ink table rows.
+**Layout.** `.band` + `.wrap`: edge `max(20px, …)`, content 1200px, section rhythm `--sec` (60–100px). One grid for the homepage: three equal columns with 32px gaps (left edges 120, 531 and 941 at 1440px); portrait, projects, timeline and contact all sit on it. No cards, no shadows, no rounded corners on content: separation is hairline + air. Projects are one large (`.pl`, text one column, screenshot two) and three small (`.p3`), with real screenshots (`/prosjekter/screenshots/`); the timeline is full-ink table rows.
 
 **Components.** `.btn` (navy fill), `.btn-q` (text + 1px underline), `.link` (sans 14px accent4 + hairline). Sticky top bar with lowercase nav links ending in a dot (`om meg.`). Live finance bar is a light hairline strip — no red/green, the sign carries direction.
 
@@ -324,8 +324,9 @@ Background appears on scroll via `nav.scrolled` rule: `rgba(225,231,255,.72)` wi
 
 See *Homepage 2026-10* above. In short:
 
-- Hero: name (Newsreader 400, up to 112px) + lead + `.btn`/`.btn-q`, with a 4:5 portrait (`profile.jpg`, 576×720) at 300px on the right. No scroll hint.
-- Numbered section labels `01`–`06`, in this order: Om meg → Prosjekter → Forskning → Bakgrunn (bare tre hovedlinjer + lenke til `/cv`; kurs, øvrig erfaring, sertifikater og anbefaling bor i CV-en) → Personlig (bilder, reisekart, bibliotek, videoer) → Kontakt.
+- Hero: name (Newsreader 400, up to 112px) + lead with links to two projects + two quiet `.btn-q`. The one `.btn` on the page belongs to the large project. Portrait (`profile.jpg`, 576×720) in the third column, cropped 5:4; 4:5 below 900px. No scroll hint.
+- Numbered section labels `01`–`04`, in this order: Prosjekter → Om meg (with two timeline rows + the link to `/cv` in the third column) → Personlig (bilder, reisekart, bibliotek, videoer) → Kontakt. The old addresses still land: `#forskning` on the thesis project, `#erfaring`, `#cv` and `#sertifiseringer` in Om meg.
+- Scroll landing is set in one place: `scroll-padding-top` on `html`, minus the section's own top padding. Menu, palette and `/#` links land alike.
 - Navy footer with the hidden-ish links (Letterboxd, GARMIN, 🚗) and the 🥚 egg badge.
 
 ### Sub-page baseline
@@ -403,3 +404,4 @@ That single instruction should be enough for the agent to stay coherent with the
 - **2026-11-11** — **`prosjekter/efaktura-radar/` migrated** to the 2026-10 system (it had only the top bar and paper/ink tokens since 2026-10-17): left-aligned header like `leie-eller-eie/`, Newsreader body, headings at 400, the meta chips as plain text with mid-dots, numbered steps as hairline rows with serif numerals, the three cards as hairline rows, the callout as a small note under a hairline, a flat terminal frame, `.btn` + `.btn-q`, sources under a hairline and the navy footer. Removed: gradient caps label, pills, circles, rounded corners, shadows, scroll-in reveal. The `kan_motta` status in the terminal is ink blue like the bar, not green. Copy unchanged.
 - **2026-11-13** — **`klima/` migrated** to the 2026-10 system (it had only the top bar and paper/ink tokens since 2026-10-17). CSS only; markup, copy, numbers and sources are untouched: left-aligned in the 1200 frame (prose to 700px, figures and lists to 860px, the key figures full width), Newsreader body at 19px, headings at 400, the section label as a small sans line above the title, the key figures, cost rows and myths as hairline rows instead of cards, the charts under a hairline, sans 13px source links, a 2px blue reading-progress line. Removed: gradient caps label, centred hero, rounded corners, shadows, scroll-in movement. The section rail shows only above 1360px, where it fits outside the frame. Medieval link colour `#d4a54a` as on `/cv` (`#8b6914` was 3.3:1 as text).
 - **2026-11-13** — **`klima/` footer and bars.** The one-line footer became the navy `.site-foot` used on `/cv`, `leie-eller-eie/` and `efaktura-radar/` (same five links; no translation keys, the page is Norwegian only). **Without the employer and degree line** the other pages carry: it does not sit under an article about climate. The bars lost their inline colours (five red, green and grey gradients and one accent blue): every bar is flat ink blue from the stylesheet, and the row label and the value say what the bar is, not the colour.
+- **2026-12-24** — **Homepage reordered.** The site became a creative outlet in October, but the order still came from the job search: the first project was 2 100px down. Projects now come first, as one large and three small on a shared three-column grid; Forskning folded into the thesis project; Bakgrunn folded into Om meg, which took over the pale field; Personlig swipes on phones; section air down from 130 to 100px. 9.5 screens became 6.3 on a 1440×900 desktop, 11.9 became 7.5 on a 390px phone. The four project images are hand-framed (see `prosjekter/screenshots/README.md`). The calm variant C style is unchanged.
