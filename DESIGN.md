@@ -57,6 +57,7 @@ Same tokens, fonts, top bar, links and navy footer as the homepage, copied into 
 - **Courses** sit in `<details>`; a `beforeprint` script opens them (Chromium does not print closed `<details>`) and `afterprint` closes them again.
 - **Print:** black on white, 10.5pt, no nav, footer reduced to the copyright line, about 4 A4 pages.
 - Rough Notation (hand-drawn marks on «MSc» and «750», added 2026-06-04) was removed: it animated on every visit.
+- **Menu up to 820px (every sub-page with this top bar, 2026-12-24):** the five links sit in their own 44px row under the logo. On `/cv`, `prosjekter/`, `leie-eller-eie/` and the 404 page the row stays when you scroll; on `klima/` and `efaktura-radar/` it scrolls away.
 
 ### Prosjekter (`prosjekter/index.html`, migrated 2026-10-17)
 
