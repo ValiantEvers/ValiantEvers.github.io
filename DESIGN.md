@@ -367,6 +367,7 @@ When you (or Claude Code) extend the site, work through this in order:
 
 1. **Read this file.** Treat it as the source of truth.
 2. **Inherit the nav and the live ticker bar** from `index.html`. Copy verbatim, including the language switcher and theme toggle wiring.
+   Copy the theme script in `<head>` from `404.html` too: set at the bottom of the page, the dark theme flashes light first on a slow network.
 3. **Use the tokens.** Reference `var(--accent)`, never hardcode hex except in dark-mode-specific or medieval-theme overrides.
 4. **Use the `--font-serif` / `--font-sans` / `--font-mono` vars** (Newsreader / Hanken Grotesk / JetBrains Mono). Don't introduce a new family.
 5. **Buttons get `:active` press states.** No exceptions.

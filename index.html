@@ -57,6 +57,15 @@
 <link rel="preload" href="fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://finance-proxy.valiantevers1809.workers.dev">
 <!-- leaflet css loaded lazily when map is opened -->
+<script>
+/* Theme before first paint, same rule as 404.html, but the homepage never opens in a saved medieval theme.
+   The script at the bottom only runs the button. */
+(function(){var t;try{t=localStorage.getItem('ve-theme');}catch(e){}
+if(t==='dark'||(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)){
+document.documentElement.setAttribute('data-theme','dark');
+var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#0e0f11');}
+})();
+</script>
 <style>
 @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:100 900;font-display:swap;src:url('/fonts/jetbrains-mono-latin-wght-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:100 900;font-display:swap;src:url('/fonts/jetbrains-mono-latin-ext-wght-normal.woff2') format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
@@ -253,7 +262,7 @@ main .hero{padding-top:clamp(40px,4.6vw,64px);padding-bottom:0}
 .pl:hover .shot img,.p3 li:hover .shot img{opacity:.88}
 /* Mørk modus: portrettet og skjermbildene har hvit eller kremhvit bakgrunn og ble de klart lyseste
    flatene på siden. Dempes litt, så blikket går til teksten først. */
-[data-theme="dark"] .portrait img,[data-theme="dark"] .shot img,[data-theme="dark"] .bk-cover,[data-theme="dark"] .vid-thumb img{filter:brightness(.88)}
+[data-theme="dark"] .portrait img,[data-theme="dark"] .shot img,[data-theme="dark"] .pimg img,[data-theme="dark"] .bk-cover,[data-theme="dark"] .vid-thumb img{filter:brightness(.88)}
 .proj-all{margin-top:36px}
 
 /* BAKGRUNN — tabellrader i fullt blekk, i høyre kolonne av Om meg */
@@ -478,6 +487,8 @@ body{font-size:17px}
 
 /* PRINT */
 @media print{
+[data-theme="dark"]{color-scheme:light;--bg:#fff;--text:#000;--text-2:#333;--muted:#333;--accent:#000;--accent4:#000;--pale:#fff;--rule:#bbb;--rule-strong:#000}
+img{filter:none !important}
 body{background:#fff !important;color:#000 !important;font-size:11pt}
 body::after,.cursor-dot,.live-bar,#mainNav,.scroll-top,.scrollhint,.palett,#travelMapWrap,.site-foot nav,.vids{display:none !important}
 main section{padding-block:1.2rem}
@@ -831,9 +842,7 @@ document.querySelectorAll('.cert-card').forEach(function(el){el.addEventListener
 /* ═══ DARK MODE ═══ */
 (function(){
 var btn=document.getElementById('themeToggle');
-var saved;try{saved=localStorage.getItem('ve-theme')}catch(e){}
-if(saved==='dark'){document.documentElement.setAttribute('data-theme','dark');btn.textContent='🌙'}
-else if(!saved&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches){document.documentElement.setAttribute('data-theme','dark');btn.textContent='🌙'}
+if(document.documentElement.getAttribute('data-theme')==='dark')btn.textContent='🌙';
 btn.addEventListener('click',function(){
 /* If medieval is active, deactivate it first via toggleMedieval */
 if(document.documentElement.getAttribute('data-theme')==='medieval'){

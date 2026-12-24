@@ -22,6 +22,14 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="preload" href="/fonts/newsreader-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+/* Theme before first paint, same rule as 404.html. The script at the bottom only runs the button. */
+(function(){var t;try{t=localStorage.getItem('ve-theme');}catch(e){}
+if(t==='dark'||t==='medieval'){document.documentElement.setAttribute('data-theme',t);}
+else if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches){document.documentElement.setAttribute('data-theme','dark');}
+if(document.documentElement.getAttribute('data-theme')){var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='medieval'?'#2a1a0e':'#0e0f11');}
+})();
+</script>
 <style>
 @font-face{font-family:'Newsreader';font-style:normal;font-weight:200 800;font-display:swap;src:url('/fonts/newsreader-latin-standard-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:'Newsreader';font-style:normal;font-weight:200 800;font-display:swap;src:url('/fonts/newsreader-latin-ext-standard-normal.woff2') format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
@@ -409,14 +417,11 @@ Previously, ELMA was the only PEPPOL SMP where norwegian organizations were regi
   setLang(sv && T[sv] && !{fr:1,de:1,ja:1}[sv] ? sv : 'no');
 
   /* -------------- theme ------------------------------------------- */
-  var savedTheme; try{savedTheme=localStorage.getItem('ve-theme')}catch(e){}
-  if(savedTheme==='dark'||savedTheme==='medieval'){
-    document.documentElement.setAttribute('data-theme',savedTheme);
-  }
   function updateThemeIcon(){
     var t=document.documentElement.getAttribute('data-theme');
     var btn=document.getElementById('themeToggle'); if(!btn) return;
     btn.textContent=(t==='dark')?'🌙':(t==='medieval'?'⚔️':'☀️');
+    var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#0e0f11':(t==='medieval'?'#2a1a0e':'#004eaa'));
   }
   updateThemeIcon();
   document.getElementById('themeToggle').addEventListener('click',function(){
@@ -424,7 +429,7 @@ Previously, ELMA was the only PEPPOL SMP where norwegian organizations were regi
     var next=(t==='dark')?null:'dark';
     if(next) document.documentElement.setAttribute('data-theme',next);
     else document.documentElement.removeAttribute('data-theme');
-    try{localStorage.setItem('ve-theme',next||'')}catch(e){}
+    try{localStorage.setItem('ve-theme',next||'light')}catch(e){}
     updateThemeIcon();
   });
 
