@@ -1222,14 +1222,17 @@ var btn=document.getElementById('scrollTopBtn');
 var logo=document.getElementById('navLogo');
 var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 function maxY(){return Math.max(0,document.documentElement.scrollHeight-window.innerHeight)}
+/* Each call takes over from the one before, so two quick menu clicks land on the last one. */
+var scrollRun=0;
 function veScrollTo(targetY){
+var run=++scrollRun;
 targetY=Math.max(0,Math.min(targetY,maxY()));
 if(reduce){document.documentElement.scrollTop=targetY;return}
 var startY=window.scrollY,dist=targetY-startY;
 if(Math.abs(dist)<2)return;
 var dur=Math.min(900,Math.max(300,Math.abs(dist)*0.45)),start=null;
 function ease(t){return t<0.5?2*t*t:1-Math.pow(-2*t+2,2)/2}
-function step(ts){if(start===null)start=ts;var t=Math.min(1,(ts-start)/dur);document.documentElement.scrollTop=startY+dist*ease(t);if(t<1)requestAnimationFrame(step)}
+function step(ts){if(run!==scrollRun)return;if(start===null)start=ts;var t=Math.min(1,(ts-start)/dur);document.documentElement.scrollTop=startY+dist*ease(t);if(t<1)requestAnimationFrame(step)}
 requestAnimationFrame(step);
 }
 window.veScrollTo=veScrollTo;
