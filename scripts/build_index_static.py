@@ -11,7 +11,7 @@ el.innerHTML = T.no[noekkel] paa hvert [data-i] og content paa hvert
 det JS-en uansett skriver, samme kilde (T.no), null drift. Soesterskript til
 build_projects_static.py.
 
-T evalueres med node (som i check_parity.py), ikke med regex, saa escapes i
+T evalueres med node, ikke med regex, saa escapes i
 strengene blir riktige. Et element hoppes over (med melding) naar baken ikke
 er trygg: nestet data-i, verdi med annet enn balansert inline-markup (raa HTML
 parses i dokumentet, ikke som et isolert innerHTML-fragment), eller noe som

@@ -14,7 +14,6 @@ import globals from "globals";
 const VANILLA_PAGES = [
   "index.html",
   "cv.html",
-  "strategi.html",
   "rekrutterer/index.html",
   "garmin/index.html",
   "leie-eller-eie/index.html",
@@ -39,11 +38,6 @@ export default [
       "scripts/**",
       "travel/**",
       "**/*.min.js",
-      // strategi.html: private/noindex internal tracker that INLINES vendored minified
-      // DOMPurify and is onclick-handler architecture (31 functions referenced only from
-      // HTML attributes the per-<script> linter can't see). Excluded to avoid vendored-code
-      // noise + onclick false-positives. (See plan; revisit if it gets refactored.)
-      "strategi.html",
       "osebx/**",
       // aksjeskatt: self-contained chart sub-page (vendored lightweight-charts + LWC global +
       // canvas series code), same shape as osebx/ — excluded from the vanilla-page linter.
