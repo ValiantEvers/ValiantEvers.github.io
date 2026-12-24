@@ -336,6 +336,8 @@ A typical sub-page keeps: tokens, fonts, motion, button/card/tag/label/banner co
 
 A typical sub-page drops: hero with profile, scroll-hint, numbered section labels.
 
+**Pages with their own style** (`fra-null-til-investor{,2,3}/`, `garmin/`, `examprep/`) don't get the nav, but they need a way home (2026-12-24): the 44px `.ve-hjem` strip as the first element in `body`, with the wordmark to `/` and «alle prosjekter.» to `/prosjekter/`. It sits in the flow and scrolls away, takes its colours from the page's own variables and is hidden in print on `garmin/` and `examprep/`. A start screen that fills the window then needs `calc(100vh - 44px)`. `prosjekter/masteroppgave/` has the same two links as a pill in its top bar. The wordmark is `/evers.svg`, used as a mask, so it follows the text colour.
+
 ---
 
 ## Theme variants

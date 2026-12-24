@@ -108,6 +108,7 @@ body::after{content:'';position:fixed;inset:0;z-index:9998;pointer-events:none;o
 #mainNav ul{list-style:none;margin:0;padding:0}#mainNav a{text-decoration:none}
 /* Up to 820px the links get their own 44px row under the logo, and the bar scrolls away with the page (sticky has no effect here). */
 @media(max-width:820px){#mainNav{position:absolute}#mainNav .nav-in{flex-wrap:wrap;gap:0;padding-block:12px 0}#mainNav .nav-right{display:contents}#mainNav .nav-links{display:flex;align-items:center;order:3;flex:0 0 100%;justify-content:space-between;gap:0;margin-top:12px}#mainNav .nav-links a{display:block;padding-block:13px;line-height:18px}#mainNav .nav-links a[href="/cv"]{padding-inline:13px}main .page-hero{padding-top:140px}}
+@media print{#mainNav .nav-links{display:none}}
 /* INNHOLD — flyttet til 2026-10-systemet 2026-11-11 (DESIGN.md «Homepage 2026-10»): Newsreader i
    brødteksten, overskrifter i 400, hårstrek og luft i stedet for kort, piller, skygger og runde
    hjørner. Teksten er uendret. Topplinjen er fortsatt fast (position:fixed), derfor 64 px ekstra
