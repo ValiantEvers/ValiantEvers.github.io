@@ -47,7 +47,7 @@ Workflow's auto-commit har `[skip ci]` så den ikke trigger seg selv. Krever
 - **Real/nominell-konvensjon**: All compounding internt skjer i nominelle
   kroner. Deflatering til realkroner kun for visning og for skatteberegning.
 - **Skatt anvendes på REAL inntekt** (ikke nominell). Forutsetter at
-  skattebrakter justeres med inflasjon over tid. Å anvende 2026-brakter på
+  skattebrakter justeres med inflasjon over tid. Å anvende dagens brakter på
   2063-nominell inntekt ville dramatisk overestimere skatten (bracket creep).
 - **Hybrid annuitet**:
   - Folketrygd: naiv `balanse / delingstall / 12` (delingstall har innebakt
@@ -73,7 +73,7 @@ Workflow's auto-commit har `[skip ci]` så den ikke trigger seg selv. Krever
 
 ## Viktige filer
 - `src/pension-engine.ts` — all matematikk, isolert testbar
-- `src/lib/tax.ts` — norsk skattemodell (2026-satser)
+- `src/lib/tax.ts` — norsk skattemodell (2027-satser)
 - `src/lib/useUrlState.ts` — URL-state sync (delbarhet)
 - `src/sanity-test.mjs` — kjør `node src/sanity-test.mjs` for å verifisere
   at modellen ikke er regrert. Forventet output: brutto 24–34k, netto 22–30k
