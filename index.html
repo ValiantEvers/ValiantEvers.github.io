@@ -213,13 +213,16 @@ body.menu-open{overflow:hidden}
 main .hero{padding-top:clamp(40px,4.6vw,64px);padding-bottom:0}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) calc((100% - 64px)/3);column-gap:32px;align-items:start}
 .portrait-col{padding-top:14px}
+/* Over 900 px går portrettet ned ved siden av overskriften «Utvalgte prosjekter», så prosjektene ikke skyves ned. */
+@media(min-width:901px){.portrait-col{position:relative;z-index:1;margin-bottom:-45%}}
 .hero h1{font-variation-settings:"opsz" 72;font-size:clamp(54px,8.4vw,112px);line-height:.98;letter-spacing:-.025em;margin-bottom:34px}
 .hero .lead{max-width:640px}
 .hero .lead a{color:var(--accent4);border-bottom:1px solid var(--rule);transition:color var(--dur) var(--ease),border-color var(--dur) var(--ease)}
 .hero .lead a:hover{color:var(--accent);border-bottom-color:var(--accent)}
 .hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:16px 30px;margin-top:40px}
-.portrait{width:100%;aspect-ratio:5/4;overflow:hidden;background:var(--bg-raised)}
-.portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 6%}
+/* 4:5 på alle bredder: hele portrettet, og hele tegneserien i middelalderbildet. */
+.portrait{width:100%;aspect-ratio:4/5;overflow:hidden;background:var(--bg-raised)}
+.portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
 .pcap{margin-top:14px;padding-top:10px;border-top:1px solid var(--rule)}
 .scrollhint{display:flex;align-items:center;gap:14px;margin-top:clamp(56px,7vw,96px)}
 .scrollhint i{display:block;width:0;height:40px;border-left:1px solid var(--rule-strong);opacity:.4}
@@ -417,8 +420,6 @@ img.emoji{display:inline-block;height:1.1em;width:1.1em;vertical-align:-.15em}
 /* RESPONS */
 @media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr) 220px;column-gap:32px}.tl li{grid-template-columns:minmax(0,1fr);row-gap:10px}.lb-hide-mobile{display:none}.bk-grid{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:28%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.bk-book{scroll-snap-align:start}.site-foot .grid{grid-template-columns:minmax(0,1fr)}.site-foot nav ul{justify-content:flex-start}}
 @media(max-width:900px){
-.portrait{aspect-ratio:4/5}
-.portrait img{object-position:50% 40%}
 .om-grid,.kt-grid{grid-template-columns:minmax(0,1fr);row-gap:40px}
 .kt-grid{row-gap:28px}
 .pl{grid-template-columns:minmax(0,1fr);row-gap:20px;padding:24px 0 36px}
