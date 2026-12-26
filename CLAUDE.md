@@ -20,6 +20,7 @@ Personal website for Valiant Evers. Vanilla HTML on GitHub Pages, custom domain 
 | `pensjonskalkulator/` | `pensjonskalkulator-src/`, which has its own `CLAUDE.md` |
 | `personligokonomi/` | The `personligokonomi` repo |
 | `RUNS` and `ANALYTICS` in `garmin/` | `scripts/build_garmin.py`. The prose analysis has numbers typed in, so rewrite it after a refresh |
+| `og-image-2.png` (link card for the homepage and `/prosjekter/`) | `scripts/og-image-2.html`, rendered by hand |
 | `hq/` | Encrypted page, published from outside this repo |
 
 `samtale_grid.json` in `formuessamtalen/` is computed offline: tax maths never runs in the browser.

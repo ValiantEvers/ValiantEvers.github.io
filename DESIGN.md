@@ -57,6 +57,7 @@ Same tokens, fonts, top bar, links and navy footer as the homepage, copied into 
 - **Courses** sit in `<details>`; a `beforeprint` script opens them (Chromium does not print closed `<details>`) and `afterprint` closes them again.
 - **Print:** black on white, 10.5pt, no nav, footer reduced to the copyright line, about 4 A4 pages.
 - Rough Notation (hand-drawn marks on «MSc» and «750», added 2026-06-04) was removed: it animated on every visit.
+- **Menu up to 820px (every sub-page with this top bar, 2026-12-24):** the five links sit in their own 44px row under the logo. On `/cv`, `prosjekter/`, `leie-eller-eie/` and the 404 page the row stays when you scroll; on `klima/` and `efaktura-radar/` it scrolls away.
 
 ### Prosjekter (`prosjekter/index.html`, migrated 2026-10-17)
 
@@ -335,6 +336,8 @@ A typical sub-page keeps: tokens, fonts, motion, button/card/tag/label/banner co
 
 A typical sub-page drops: hero with profile, scroll-hint, numbered section labels.
 
+**Pages with their own style** (`fra-null-til-investor{,2,3}/`, `garmin/`, `examprep/`) don't get the nav, but they need a way home (2026-12-24): the 44px `.ve-hjem` strip as the first element in `body`, with the wordmark to `/` and «alle prosjekter.» to `/prosjekter/`. It sits in the flow and scrolls away, takes its colours from the page's own variables and is hidden in print on `garmin/` and `examprep/`. A start screen that fills the window then needs `calc(100vh - 44px)`. `prosjekter/masteroppgave/` has the same two links as a pill in its top bar. The wordmark is `/evers.svg`, used as a mask, so it follows the text colour.
+
 ---
 
 ## Theme variants
@@ -366,6 +369,7 @@ When you (or Claude Code) extend the site, work through this in order:
 
 1. **Read this file.** Treat it as the source of truth.
 2. **Inherit the nav and the live ticker bar** from `index.html`. Copy verbatim, including the language switcher and theme toggle wiring.
+   Copy the theme script in `<head>` from `404.html` too: set at the bottom of the page, the dark theme flashes light first on a slow network.
 3. **Use the tokens.** Reference `var(--accent)`, never hardcode hex except in dark-mode-specific or medieval-theme overrides.
 4. **Use the `--font-serif` / `--font-sans` / `--font-mono` vars** (Newsreader / Hanken Grotesk / JetBrains Mono). Don't introduce a new family.
 5. **Buttons get `:active` press states.** No exceptions.

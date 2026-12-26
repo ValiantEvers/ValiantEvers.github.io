@@ -18,6 +18,7 @@ Click trigger (works on mobile too):
 Discoverability clues (intentional, keep subtle — added 2026-07-06):
 - Prins clue is baked into the fact-card copy (data-i="ff1d") in no/en/fr — points at typing his "title"
 - Waffle clue is in the Belgia fact-card copy (data-i="ff3d") in no/en
+- On touch screens (2026-12-24) the script right after the `T` dictionary rewrites both in no/en: the Prins clue points at three taps on the portrait, and the waffle sentence goes. It replaces the exact sentence, so change both places together
 - Console greeting (inline <script> right after #pageFlash) nudges toward a few triggers
 - penger/tangen are left unhinted on purpose — rewards for the persistent (the console greeting names prins and viking)
 
