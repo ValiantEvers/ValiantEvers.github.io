@@ -41,8 +41,7 @@ The commit history can't be taken back, so write folder names and commit message
 - **Preparation pages for interviews and the like:** neutral folder names and messages («prep: oppdatert innhold»), never
   an employer's name, and no password that can be guessed from the context. Consider a private repo first.
 - **Unlisted pages** stay out of `sitemap.xml`, `robots.txt`, the eslint lists, the gallery and internal links:
-  `strategi.html`, `hq/`, `nb-watch/`, `prosjekter/finansielle-maler/`. Commits about `hq/` say only «oppdatert intern side».
-- `strategi.html` shows its scoring in plain text. That risk is accepted (Valiant 2026-08-14); don't add more there.
+  `hq/`, `nb-watch/`, `prosjekter/finansielle-maler/`. Commits about `hq/` say only «oppdatert intern side».
 
 ## Easter eggs
 
@@ -52,7 +51,7 @@ dialog or a keyboard shortcut on the homepage.
 - Typed on the keyboard, desktop only: `prins`/`prince`, `run`, `waffle`/`vaffel`, `thesis`, `viking`, `penger`, `tangen`,
   `disco`. Three clicks on the profile photo also start medieval mode. The eight are counted by the egg hunter.
 - A new or changed egg must also be updated in `EGGS` and `WORDS` at the bottom of `index.html`.
-- `jobb`, `leilighet` and `ingrid` are private: no hints, never in `EGGS`, `WORDS` or the console greeting.
+- `leilighet` and `ingrid` are private: no hints, never in `EGGS`, `WORDS` or the console greeting.
 - A new `<dialog>` must call `stopPropagation()` on key presses, or typing in it triggers eggs. No shortcut may be a
   plain letter: `K` alone would break «viking».
 - `mjød` and the Konami code were removed on purpose. Don't bring them back without asking.

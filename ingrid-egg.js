@@ -1,6 +1,6 @@
 /* ═══ INGRID-EGGET v2 · «Fire dager i København» ═══
    Skriv «ingrid» på forsiden, eller åpne evers.no/#ingrid.
-   Uomtalt og utelles med vilje, som «jobb»: står ikke i EGGS/WORDS.
+   Uomtalt og utelles med vilje: står ikke i EGGS/WORDS.
    Alt er tegnet og komponert i kode: ingen bilder, ingen lydfiler, ingen biblioteker.
    Esc eller ✕ lukker, M slår lyden av og på. Redusert bevegelse: sluttbildet stille, uten lyd.
    Bildet er en ren funksjon av tiden t, så det kan spoles og tas opp bilde for bilde. */

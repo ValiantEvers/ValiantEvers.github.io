@@ -1114,12 +1114,6 @@ rideAcrossScreen('viking-easter-egg.png',9,'-40%');
 emojiRain(['⚔️','🇳🇴','🛡️','🐉','⛵','🇳🇴','⚔️','🏔️']);
 }
 
-/* JOBB */
-if(!triggered&&buf.includes('jobb')){
-triggered=true;
-window.open('/strategi.html','_blank');
-}
-
 /* LEILIGHET (privat, telles ikke) */
 if(!triggered&&buf.includes('leilighet')){
 triggered=true;
@@ -1408,7 +1402,7 @@ sync();
 })();
 </script>
 
-<!-- ═══ EGG-JEGER (2026-08-14): teller funnede påskeegg med EGNE lyttere — rører aldri trigger-koden. «jobb» telles aldri. Endres et egg: oppdater EGGS/WORDS her. ═══ -->
+<!-- ═══ EGG-JEGER (2026-08-14): teller funnede påskeegg med EGNE lyttere — rører aldri trigger-koden. Private egg telles aldri. Endres et egg: oppdater EGGS/WORDS her. ═══ -->
 <style>
 .egg-badge{background:none;border:none;cursor:pointer;font:inherit;color:inherit;opacity:.45;transition:opacity .2s;padding:0 .3rem}
 .egg-badge:hover{opacity:.9}
