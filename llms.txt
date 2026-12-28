@@ -1,0 +1,52 @@
+# Valiant Evers
+
+> Personlig nettsted for Valiant Evers, Client Services Manager i Euronext Securities Oslo (Verdipapirsentralen ASA) siden september 2026. Han har MSc i finans fra Handelshøyskolen BI. Her ligger CV-en, masteroppgaven og gratis verktøy om norsk privatøkonomi: et læringsspill, en pensjonskalkulator og en kalkulator for å leie eller eie bolig.
+
+In English: this is the personal website of Valiant Evers, who works at Euronext Securities Oslo, the Norwegian central securities depository. Most pages are in Norwegian. The homepage and the CV can be switched to English.
+
+Greit å vite når du bruker innholdet:
+
+- Verktøyene gjelder norske regler. Satser og beløpsgrenser endres hvert år, så les tallene og årstallet på selve siden.
+- Sidene er laget for læring. De er ikke finansiell rådgivning, og de er Valiants private prosjekter, ikke Euronexts.
+- Kalkulatorene og spillet kjører i nettleseren, så mye av innholdet vises først når JavaScript kjører.
+
+## Om Valiant
+
+- [Forsiden](https://www.evers.no/): hvem han er, utvalgte prosjekter og kontakt
+- [CV](https://www.evers.no/cv): erfaring, utdanning, kurs og anbefaling
+- [LinkedIn](https://www.linkedin.com/in/valiant-evers/): profil og enkleste vei til kontakt
+- [GitHub](https://github.com/ValiantEvers): åpen kildekode
+
+## Forskning
+
+- [Masteroppgaven, forklart](https://www.evers.no/prosjekter/masteroppgave/): finansiell kunnskap, overkonfidens og risiko blant 750 norske privatinvestorer. Skrevet med Henrik Bekkevold ved BI i 2026, karakter A
+- [Hele masteroppgaven (PDF)](https://www.evers.no/docs/Master%20Thesis.pdf): på engelsk
+
+## Renteriket, spill om privatøkonomi
+
+- [Renteriket](https://www.evers.no/renteriket/): gratis læringsspill uten innlogging, med nitten oppdrag om blant annet budsjett, buffer, gjeld, fond, skatt, bolig, pensjon og svindel
+- [For lærere](https://www.evers.no/renteriket/laerer.html): kompetansemål i LK20 for hvert oppdrag, og et opplegg for én skoletime
+- [Dagens rentegåte](https://www.evers.no/renteriket/dagens.html): ett regnestykke om penger hver dag, likt for alle
+- [Budrunden](https://www.evers.no/renteriket/budrunden.html): øv på å sette og holde en grense i en budrunde
+- [Handlingsregelen](https://www.evers.no/renteriket/handlingsregelen.html): styr statsbudsjettet og bruken av oljefondet over flere stortingsperioder
+
+## Kalkulatorer og verktøy
+
+- [Pensjonskalkulator](https://www.evers.no/pensjonskalkulator/): folketrygd, tjenestepensjon, AFP, IPS og egen sparing i ett regnestykke
+- [Leie eller eie?](https://www.evers.no/leie-eller-eie/): sammenligner å eie bolig med å leie og investere differansen
+- [Formuessamtalen](https://www.evers.no/formuessamtalen/): demo av en rådgivningssamtale, sett fra kundens side av bordet
+- [Personlig økonomi](https://www.evers.no/personligokonomi/): fem korte verktøy om blant annet renters rente, inflasjon og alternativkostnad
+- [E-fakturaradar](https://www.evers.no/prosjekter/efaktura-radar/): sjekker hvilke norske virksomheter som kan motta EHF-faktura
+
+## Guider og artikler
+
+- [Fra null til investor, del 1](https://www.evers.no/fra-null-til-investor/): personlig økonomi fram til første fondskjøp
+- [Del 2: fra nybegynner til trygg investor](https://www.evers.no/fra-null-til-investor2/): fondsvalg, risiko og portefølje
+- [Del 3: din første investering](https://www.evers.no/fra-null-til-investor3/): konto, fondsvalg og gjennomføring steg for steg
+- [Klima](https://www.evers.no/klima/): hvor klimaet står, hva det koster Norge, og kilden bak hvert tall
+
+## Optional
+
+- [Alle prosjekter](https://www.evers.no/prosjekter/): galleriet med alt som er publisert
+- [Julekalenderen 2026](https://www.evers.no/renteriket/julekalender.html): 24 oppgaver om privatøkonomi, med satsene for 2026
+- [VM-simulator 2026](https://www.evers.no/wc2026/): simulerer fotball-VM med Elo-rangering

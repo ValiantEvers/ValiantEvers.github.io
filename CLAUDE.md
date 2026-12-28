@@ -61,6 +61,8 @@ dialog or a keyboard shortcut on the homepage.
 - Finance bar: S&P 500 (`^GSPC`), OSEBX (`OSEBX.OL`, not `^OSEAX`) and EUR/NOK.
 - Letterboxd and the macro data come from GitHub Actions.
 - Travel map: Leaflet. The tile key is locked to evers.no, so a grey map on localhost is expected.
+- `llms.txt` describes the public pages for AI assistants, and `llm.txt` only points to it. A page added to or removed from
+  `sitemap.xml` must change there too. Unlisted pages never go in.
 - Visitor counter: the script marked `<!-- besøksmåler -->` before `</body>`. Copy it to every new public page. Details:
   `finance-proxy/README.md`.
 - Glimt carousel: images in `glimt/`. The film is silent on purpose, because its music isn't licensed. Read
