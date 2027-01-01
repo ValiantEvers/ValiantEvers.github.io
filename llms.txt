@@ -48,6 +48,7 @@ Greit å vite når du bruker innholdet:
 ## Optional
 
 - [Dagen](https://www.evers.no/dagen/): velg en dato og se avisforsiden, været og ordene fra den dagen
+- [Quinze](https://www.evers.no/quinze/): fransk på et kvarter om dagen, mellomnivå (B1), med norsk forklaring
 - [Alle prosjekter](https://www.evers.no/prosjekter/): galleriet med alt som er publisert
 - [Julekalenderen 2026](https://www.evers.no/renteriket/julekalender.html): 24 oppgaver om privatøkonomi, med satsene for 2026
 - [VM-simulator 2026](https://www.evers.no/wc2026/): simulerer fotball-VM med Elo-rangering

@@ -87,3 +87,7 @@ latin/latin-ext subsets.)
 
 `abril-fatface-latin.woff2` og `familjen-grotesk-latin.woff2` brukes bare av `dagen/`. Hentet fra
 `@fontsource/abril-fatface` og `@fontsource-variable/familjen-grotesk` (begge SIL OFL 1.1), bare latin.
+
+## Quinze
+
+`overpass-latin.woff2` brukes bare av `quinze/`. Hentet fra `@fontsource-variable/overpass` (SIL OFL 1.1), bare latin.

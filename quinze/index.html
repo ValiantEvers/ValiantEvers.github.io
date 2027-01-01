@@ -1,0 +1,269 @@
+<!DOCTYPE html><html lang="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Quinze · Valiant Evers</title>
+<meta name="description" content="Fransk på et kvarter om dagen: ekte togopprop fra Brussel, snakking, skriving med retting og belgiske nyheter.">
+<meta property="og:type" content="website"><meta property="og:title" content="Quinze"><meta property="og:description" content="Fransk på et kvarter om dagen: ekte togopprop fra Brussel, snakking, skriving med retting og belgiske nyheter."><meta property="og:url" content="https://www.evers.no/quinze/"><meta property="og:image" content="https://www.evers.no/og-image.png">
+<link rel="canonical" href="https://www.evers.no/quinze/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<style>@font-face{font-family:Overpass;font-weight:100 900;font-display:swap;src:url(/fonts/overpass-latin.woff2) format('woff2')}
+:root{--skilt:#003f87;--gul:#ffd21f;--grunn:#e3e8ea;--blekk:#10233a;--hvit:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--grunn);color:var(--blekk);font:18px/1.5 Overpass,system-ui,sans-serif;padding-bottom:110px}
+h1,h2,h3,p,ul,dl,dd,ol{margin:0;padding:0}:focus-visible{outline:3px solid var(--skilt);outline-offset:3px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.ve-hjem{background:var(--skilt);color:#fff;font-size:14px;display:flex;align-items:center;gap:14px;height:44px;padding:0 max(20px,calc(50% - 300px))}.ve-hjem a{display:inline-flex;align-items:center;height:44px;font-weight:400;text-decoration:none}.ve-hjem a:hover{text-decoration:underline}.ve-hjem :focus-visible{outline-color:#fff}.iokt .ve-hjem,body.iokt .ve-hjem{display:none}.ve-logo{width:100px;height:14px;background:currentColor;-webkit-mask:url(/evers.svg) left center/contain no-repeat;mask:url(/evers.svg) left center/contain no-repeat}.kilder{margin-top:32px!important}
+header{background:var(--skilt);color:#fff;padding:16px 20px 18px}header>div{max-width:640px;margin:auto}
+h1{font-size:30px;font-weight:800;line-height:1;letter-spacing:-.02em}.iokt h1{display:none}
+#linje{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);margin-top:20px;position:relative;font-size:15px;text-align:center}.iokt #linje{margin-top:4px}
+#linje:before,#linje:after{content:"";position:absolute;left:10%;top:8px;height:4px;width:80%;background:rgba(255,255,255,.4)}#linje:after{background:var(--gul);transform:scaleX(var(--gjort,0));transform-origin:0 0;transition:transform .6s}
+#linje i{display:block;width:20px;height:20px;border-radius:50%;margin:0 auto 6px;background:var(--skilt);border:4px solid #fff;position:relative;z-index:1}#linje .ferdig i{background:var(--gul);border-color:var(--gul)}#linje .na i{background:#fff;box-shadow:0 0 0 4px var(--gul)}#linje .na{font-weight:800}
+main{max-width:640px;margin:auto;padding:28px 20px;display:block}#skjerm>*+*{margin-top:16px}
+h2{font-size:29px;line-height:1.2;font-weight:700;letter-spacing:-.01em;text-wrap:balance}h3{font-size:20px;font-weight:700}
+.teller,.liten{font-size:16px}label{display:block;font-weight:600}
+textarea{width:100%;font:inherit;font-size:20px;color:inherit;background:#fff;border:2px solid var(--blekk);border-radius:4px;padding:12px 14px;resize:vertical}label+textarea{margin-top:6px!important}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+.tegn{display:flex;flex-wrap:wrap;gap:6px}.tegn button{min-width:44px;height:44px;background:#fff;border:1.5px solid var(--blekk);border-radius:4px;font-size:20px}
+.bunn{position:fixed;inset:auto 0 0;background:linear-gradient(transparent,var(--grunn) 30%);padding:26px 20px 18px;pointer-events:none}#knapp{display:block;width:100%;max-width:600px;margin:auto;min-height:56px;background:var(--gul);border:0;border-radius:4px;font-size:20px;font-weight:800;pointer-events:auto}#knapp[hidden]{display:none}#knapp:disabled{opacity:.6}
+.dom{font-size:20px;font-weight:800;padding:10px 14px;border-left:8px solid}.ja{background:#d6e6f7;border-color:var(--skilt)}.nei{background:#ffe5cf;border-color:#c2570c}
+.lenke{background:none;border:0;padding:10px 0;margin-right:18px;text-decoration:underline;text-underline-offset:4px;font-weight:600;min-height:44px}a{color:inherit;font-weight:600;text-underline-offset:4px}
+.valg{display:grid;gap:10px}.valg button{text-align:left;background:#fff;border:2px solid var(--blekk);border-radius:4px;padding:13px 16px;min-height:52px;font-size:19px;font-weight:600}.valg button:disabled{cursor:default;color:var(--blekk);border-color:#9fb0bd}.valg .rett{background:#d6e6f7;border-color:var(--skilt)!important}.valg .gal{background:#ffe5cf;border-color:#c2570c!important}
+.lyd{display:flex;align-items:center;gap:16px}#spill,.mic{background:var(--skilt);color:#fff;border:0;border-radius:4px;min-height:52px;padding:0 24px;font-weight:700}.mic{width:100%;min-height:88px;font-size:22px}.mic[aria-pressed=true]{background:var(--blekk);box-shadow:0 0 0 6px var(--gul)}
+.manus{background:#fff;padding:16px 18px;white-space:pre-line;font-size:19px}.manus:empty{display:none}mark{background:none;color:inherit;border-bottom:4px solid #c2570c;font-weight:700}
+#fasit>*+*{margin-top:12px}.feil{list-style:none;display:grid;gap:14px}.feil li{border-left:4px solid #c2570c;padding-left:14px}
+.tavle{width:100%;border-collapse:collapse;background:var(--blekk);color:#fff;font-size:20px;font-weight:600;font-variant-numeric:tabular-nums}.tavle caption{background:var(--blekk);color:#fff;text-align:left;padding:14px 16px 6px}.tavle td{padding:9px 16px;border-top:1px solid #3c4f66}.tavle td:first-child{color:var(--gul)}.tavle td:last-child{text-align:right}
+.ord{background:none;border:0;padding:0;font:inherit;text-align:inherit;text-decoration:underline dotted 1.5px;text-underline-offset:5px;letter-spacing:inherit}.ord:hover{background:var(--gul)}.def{min-height:96px;border-left:8px solid var(--gul);padding-left:14px}
+.tall{display:grid;grid-template-columns:1fr auto;gap:8px 20px}.tall dd{font-weight:800;text-align:right}
+.prove{margin-top:36px!important}.prove>*+*{margin-top:12px}.rute{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}.rute span{display:grid;place-items:center;height:44px;background:#fff;font-weight:600;font-variant-numeric:tabular-nums}.rute .ok{background:var(--skilt);color:#fff;font-weight:800}.rute .idag{outline:3px solid var(--blekk);outline-offset:-3px}
+#varsel{max-width:600px;margin:0 auto 8px;font-weight:700;background:var(--grunn)}#varsel:empty{display:none}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><nav class="ve-hjem" aria-label="evers.no"><a href="/" aria-label="evers.no, forsiden"><span class="ve-logo"></span></a><a href="/prosjekter/">alle prosjekter.</a></nav>
+<header><div><h1>Quinze</h1><ol id="linje"></ol></div></header><main id="skjerm"></main><div class="bunn"><p id="varsel" role="alert"></p><button id="knapp" type="button"></button></div>
+<script>
+// Pensum på B1. fr[0] er fasit, resten godtas også.
+const DAGER=[
+{tema:'Jobb og fortid',
+ kort:[
+  {no:'Jeg savner deg.',fr:['Tu me manques.'],tips:'Omvendt av norsk: den du savner, er subjektet. «Je te manque» betyr «du savner meg».'},
+  {no:'Jeg har bodd her i tre år (og bor her ennå).',fr:["J'habite ici depuis trois ans.","Ça fait trois ans que j'habite ici."],tips:'Depuis med presens når det fortsatt pågår.'},
+  {no:'Da jeg kom fram, regnet det.',fr:['Quand je suis arrivé, il pleuvait.','Il pleuvait quand je suis arrivé.','Lorsque je suis arrivé, il pleuvait.'],tips:'Passé composé for det som skjedde, imparfait for bakgrunnen.'},
+  {no:'Hvis jeg hadde tid, ville jeg reist.',fr:["Si j'avais le temps, je partirais.","Si j'avais du temps, je partirais.","Si j'avais le temps, je voyagerais.","Si j'avais du temps, je voyagerais."],tips:'Si + imparfait, så conditionnel. Aldri conditionnel rett etter si.'},
+  {no:'Jeg har nettopp spist.',fr:['Je viens de manger.'],tips:'Venir de + infinitiv = nettopp ha gjort noe.'},
+  {no:'Vi må snakke om det.',fr:["Il faut qu'on en parle.",'Il faut en parler.','Nous devons en parler.','On doit en parler.'],tips:'Parler de noe blir «en parler».'}],
+ dialog:{tittel:'Første uke på kontoret',linjer:[
+  ['A',"Salut ! Alors, ta première semaine, ça s'est bien passé ?"],
+  ['B',"Plutôt, oui. Mais lundi, je me suis trompé d'étage et j'ai assisté à la mauvaise réunion pendant vingt minutes."],
+  ['A',"Non ! Et personne ne t'a rien dit ?"],
+  ['B',"Si, à la fin. Le directeur m'a demandé mon avis sur le budget. J'ai dit que je devais y réfléchir."],
+  ['A',"Et il t'a répondu quoi ?"],
+  ['B',"Que c'était la réponse la plus honnête de la matinée."]],
+  sporsmal:[["Pourquoi est-il allé à la mauvaise réunion ?",["Il s'est trompé d'étage","Il est arrivé en retard","On lui a donné la mauvaise heure"]],
+   ["Que voulait savoir le directeur ?",["Son avis sur le budget","Son nom","Pourquoi il était là"]],
+   ["Comment le directeur a-t-il réagi ?",["Il a apprécié sa franchise","Il s'est fâché","Il l'a invité à déjeuner"]]]},
+ snakk:[["Qu'est-ce que tu as fait hier soir ?",'Minst to ting i passé composé.',"Hier soir, j'ai dîné avec des amis et on a regardé un film. Je suis rentré vers minuit."],
+  ["Depuis combien de temps apprends-tu le français, et pourquoi ?",'Depuis + presens. Parce que + grunn.',"J'apprends le français depuis presque trois ans, parce que j'ai de la famille en Belgique."],
+  ["Raconte une fois où tu t'es trompé.",'Je me suis trompé de … Bakgrunn i imparfait.',"Un jour, je me suis trompé de train. Je lisais et je n'ai pas entendu l'annonce."]],
+ skriv:['Hva gjorde du i helgen eller i går? Skriv tre setninger i fortid.','Bruk minst én imparfait og én passé composé.']},
+{tema:'Reise og problemer',
+ kort:[
+  {no:'Toget jeg tok, var forsinket.',fr:["Le train que j'ai pris était en retard.","Le train que j'ai pris avait du retard."],tips:'Que når det er objekt, qui når det er subjekt.'},
+  {no:'Jeg er vant til det.',fr:["J'y suis habitué.","J'en ai l'habitude.","Je suis habitué à ça."],tips:'Habitué à noe blir y, l’habitude de noe blir en.'},
+  {no:'Det er noe jeg trenger.',fr:["C'est quelque chose dont j'ai besoin."],tips:'Avoir besoin de krever dont.'},
+  {no:'Jeg ringer deg tilbake så snart jeg kan.',fr:['Je te rappelle dès que je peux.','Je te rappellerai dès que je pourrai.','Je te rappelle dès que possible.'],tips:'Er første ledd i futur, skal det også være futur etter dès que.'},
+  {no:'Jeg klarte det ikke.',fr:["Je n'y suis pas arrivé.","Je n'ai pas réussi.","J'y suis pas arrivé."],tips:'Arriver à faire = klare å gjøre.'},
+  {no:'Det kommer an på været.',fr:['Ça dépend du temps.','Cela dépend du temps.','Ça dépend de la météo.'],tips:'Dépendre de, aldri «sur».'}],
+ dialog:{tittel:'I resepsjonen',linjer:[
+  ['A',"Bonsoir, j'ai réservé une chambre au nom de Lambert."],
+  ['B',"Bonsoir monsieur. Je ne vois rien à ce nom-là. Vous avez réservé pour ce soir ?"],
+  ['A',"Oui, j'ai reçu la confirmation hier. Attendez, je vous la montre."],
+  ['B',"Ah, je comprends. C'est pour notre hôtel de Namur, pas celui de Bruxelles."],
+  ['A',"Ce n'est pas vrai… Il vous reste quelque chose, au moins ?"],
+  ['B',"Une petite chambre au dernier étage. L'ascenseur est en panne, mais je vous offre le petit déjeuner."]],
+  sporsmal:[["Quel est le problème avec la réservation ?",["Elle est pour un autre hôtel","Elle est pour demain","Elle n'a pas été payée"]],
+   ["Que propose la réception ?",["Une chambre au dernier étage","Un taxi pour Namur","Un remboursement"]],
+   ["Pourquoi le petit déjeuner est-il offert ?",["L'ascenseur ne marche pas","La chambre est bruyante","Le client est fidèle"]]]},
+ snakk:[["Décris ton trajet pour aller au travail.",'D’abord, ensuite, enfin. Hvor lang tid?',"D'abord, je marche jusqu'au métro. Ensuite, je prends la ligne deux. En tout, ça me prend vingt-cinq minutes."],
+  ["Un client n'est pas content. Que lui dis-tu ?",'Je suis désolé pour … Je vais …',"Je suis désolé pour ce retard. Je comprends que c'est gênant. Je vais vérifier et je vous rappelle avant midi."],
+  ["Où aimerais-tu habiter si tu pouvais choisir ?",'Conditionnel: j’aimerais, j’habiterais.',"Si je pouvais choisir, j'habiterais au bord de la mer, parce que j'aime nager le matin."]],
+ skriv:['Skriv en kort klage til et hotell. Tre setninger, høflig.','Bruk vous, og si hva du vil at de skal gjøre.']},
+{tema:'Meninger og råd',
+ kort:[
+  {no:'Jeg vil at du skal komme.',fr:['Je veux que tu viennes.'],tips:'Vouloir que krever subjonctif.'},
+  {no:'Selv om det er dyrt, er det verdt det.',fr:["Même si c'est cher, ça vaut le coup.","Même si c'est cher, ça vaut la peine.","Bien que ce soit cher, ça vaut le coup.","Bien que ce soit cher, ça vaut la peine."],tips:'Même si + indikativ, bien que + subjonctif.'},
+  {no:'Jeg burde ha sagt det til deg.',fr:["J'aurais dû te le dire."],tips:'J’aurais dû + infinitiv = jeg burde ha.'},
+  {no:'Det er ikke min feil.',fr:["Ce n'est pas ma faute.","C'est pas ma faute.","Ce n'est pas de ma faute."],tips:'Faute er hunkjønn: ma faute.'},
+  {no:'Jeg gleder meg til å se deg.',fr:["J'ai hâte de te voir.","Je me réjouis de te voir."],tips:'«Je me réjouis» er vanligst i Belgia og Sveits.'},
+  {no:'Han later som han sover.',fr:['Il fait semblant de dormir.'],tips:'Faire semblant de + infinitiv.'}],
+ dialog:{tittel:'Leiligheten',linjer:[
+  ['A',"Alors, cet appartement, tu le prends ?"],
+  ['B',"J'hésite. Il est lumineux et bien situé, mais le loyer dépasse ce que je m'étais fixé."],
+  ['A',"De combien ?"],
+  ['B',"De cent cinquante euros, sans les charges. Et il faudrait refaire la salle de bains."],
+  ['A',"À ta place, je négocierais. S'il est vide depuis deux mois, c'est qu'il y a une raison."],
+  ['B',"Tu as raison. Je vais rappeler l'agence demain matin."]],
+  sporsmal:[["Qu'est-ce qui le fait hésiter ?",["Le loyer est trop élevé","L'appartement est sombre","Le quartier ne lui plaît pas"]],
+   ["Quel conseil lui donne-t-on ?",["De négocier","De chercher ailleurs","D'attendre deux mois"]],
+   ["Que va-t-il faire ?",["Rappeler l'agence","Signer demain","Refaire la salle de bains"]]]},
+ snakk:[["Es-tu pour ou contre le télétravail ? Pourquoi ?",'À mon avis … D’un côté … de l’autre …',"À mon avis, deux jours par semaine, c'est l'idéal. D'un côté, on se concentre mieux. De l'autre, on perd le contact avec les collègues."],
+  ["Qu'est-ce que tu aurais dû faire cette semaine ?",'J’aurais dû + infinitiv.',"J'aurais dû aller courir et j'aurais dû me coucher plus tôt."],
+  ["Quel conseil donnerais-tu à quelqu'un qui apprend le norvégien ?",'À ta place … Il faut que tu + subjonctif.',"À ta place, je regarderais la télé avec des sous-titres. Il faut que tu parles dès le premier jour."]],
+ skriv:['Hva mener du om å bo i en storby? Skriv tre setninger.','Bruk bien que eller même si én gang.']}
+];
+'use strict';
+const $=s=>document.querySelector(s),H=$('#skjerm'),K=$('#knapp');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const stokk=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const dag=(d=new Date())=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const pluss=n=>{const d=new Date();d.setDate(d.getDate()+n);return dag(d)};
+const vent=ms=>new Promise(r=>setTimeout(r,ms));
+
+/* lagring */
+let D={kort:{},okter:[],start:null};
+try{D={...D,...JSON.parse(localStorage.getItem('quinze')||'{}')}}catch{/* privat vindu */}
+const lagre=()=>{try{localStorage.setItem('quinze',JSON.stringify(D))}catch{$('#varsel').textContent='Nettleseren lagrer ikke fremgangen her.'}};
+const TRINN=[1,3,7,16,35,80];
+function planlegg(k,ok){const c=D.kort[k.fr[0]]||{k,t:-1};c.t=ok?Math.min(c.t+1,TRINN.length-1):0;c.neste=pluss(TRINN[c.t]);D.kort[k.fr[0]]=c;lagre()}
+
+/* stemme */
+let stemmer=[];const lastStemmer=()=>{stemmer=speechSynthesis.getVoices().filter(v=>/^fr/i.test(v.lang)).sort((a,b)=>/^fr[-_]BE/i.test(b.lang)-/^fr[-_]BE/i.test(a.lang))};
+if('speechSynthesis' in window){lastStemmer();speechSynthesis.onvoiceschanged=lastStemmer}
+let talenr=0;
+// Chrome kutter lange opplesninger etter rundt 15 sekunder, så teksten leses setning for setning
+async function si(tekst,valg={}){const nr=talenr;let ok=true;for(const d of tekst.match(/[^.!?…]+[.!?…]*\s*/g)||[tekst]){if(nr!==talenr)return false;ok=await siEn(d.trim(),valg)&&ok}return ok}
+function siEn(tekst,{fart=1,hoyde=1,stemme=0}){return new Promise(r=>{if(!tekst||!('speechSynthesis' in window))return r(false);const u=new SpeechSynthesisUtterance(tekst);u.lang='fr-FR';if(stemmer.length)u.voice=stemmer[stemme%stemmer.length];u.rate=fart;u.pitch=hoyde;
+  const t=setTimeout(()=>r(false),3000+tekst.length*160/fart);u.onend=()=>{clearTimeout(t);r(true)};u.onerror=()=>{clearTimeout(t);r(false)};speechSynthesis.speak(u)})}
+const stille=()=>{talenr++;if('speechSynthesis' in window)speechSynthesis.cancel()};
+let lydCtx,stoy;
+function stasjon(niva){try{lydCtx??=new AudioContext();lydCtx.resume();if(!stoy){const b=lydCtx.createBuffer(1,lydCtx.sampleRate*4,lydCtx.sampleRate),d=b.getChannelData(0);let x=0;for(let i=0;i<d.length;i++){x=(x+.02*(Math.random()*2-1))/1.02;d[i]=x*3}const s=lydCtx.createBufferSource();s.buffer=b;s.loop=true;stoy=lydCtx.createGain();stoy.gain.value=0;s.connect(stoy).connect(lydCtx.destination);s.start()}stoy.gain.setTargetAtTime(niva,lydCtx.currentTime,.2)}catch{/* uten støy */}}
+function ding(){return new Promise(r=>{try{lydCtx??=new AudioContext();const n=lydCtx.currentTime;[[659,0],[523,.32],[392,.64]].forEach(([f,t])=>{const o=lydCtx.createOscillator(),g=lydCtx.createGain();o.frequency.value=f;g.gain.setValueAtTime(0,n+t);g.gain.linearRampToValueAtTime(.16,n+t+.02);g.gain.exponentialRampToValueAtTime(.001,n+t+.7);o.connect(g).connect(lydCtx.destination);o.start(n+t);o.stop(n+t+.75)});setTimeout(r,1250)}catch{r()}})}
+
+/* skjerm */
+const STOPP=['Repeter','Lytt','Snakk','Skriv','Les'];let her=-1;
+function linje(){$('#linje').innerHTML=STOPP.map((s,i)=>`<li class="${i<her?'ferdig':i===her?'na':''}"${i===her?' aria-current="step"':''}><i></i>${s}${i<her?'<span class="vh"> ferdig</span>':''}</li>`).join('');$('#linje').style.setProperty('--gjort',Math.max(her,0)/4)}
+function vis(html,knapp,fn){H.innerHTML=html;K.hidden=!knapp;K.disabled=false;K.textContent=knapp||'';K.onclick=fn||null;scrollTo(0,0)}
+const neste=(html,knapp='Videre')=>new Promise(r=>vis(html,knapp,()=>r()));
+const RES={rett:0,av:0,snakket:0,feil:0,nye:0};
+
+/* 1 repeter */
+const norm=s=>s.toLowerCase().replace(/[’‘`]/g,"'").replace(/[.,!?;:…«»"]/g,' ').replace(/\s+/g,' ').trim();
+const uten=s=>norm(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/œ/g,'oe');
+// Fasiten er skrevet i hankjønn; hunkjønn av partisippet godtas
+const kjonn=s=>s.replace(/\b(arrive|habitue|trompe|rentre|alle)e\b/g,'$1');
+function sjekk(svar,fr){if(fr.some(f=>norm(f)===norm(svar)||kjonn(uten(f))===kjonn(uten(svar))&&norm(svar).match(/[éèêàçùîôû]/g)?.length>=(norm(f).match(/[éèêàçùîôû]/g)||[]).length))return 'rett';return fr.some(f=>kjonn(uten(f))===kjonn(uten(svar)))?'aksent':'feil'}
+async function kort(k,i,n,igjen=false){
+  const svar=await new Promise(r=>{vis(`<p class="teller">${i} av ${n}</p><h2>${esc(k.no)}</h2><label for="s">Skriv det på fransk</label><textarea id="s" rows="2" lang="fr" autocapitalize="sentences" autocomplete="off" spellcheck="false"></textarea><div class="tegn">${[...'éèêàçùîôœ’'].map(c=>`<button type="button">${c}</button>`).join('')}</div>`,'Sjekk',()=>r($('#s').value));
+    $('#s').focus({preventScroll:true});$('#s').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();K.click()}};H.querySelector('.tegn').onclick=e=>{const b=e.target.closest('button');if(!b)return;const s=$('#s');s.setRangeText(b.textContent,s.selectionStart,s.selectionEnd,'end');s.focus()}});
+  const u=sjekk(svar,k.fr);let ok=u!=='feil';si(k.fr[0]);
+  await new Promise(r=>{vis(`<p class="dom ${ok?'ja':'nei'}">${u==='rett'?'✓ Riktig':u==='aksent'?'✓ Riktig, men se på aksentene':'✗ Ikke helt'}</p>${svar.trim()&&u!=='rett'?`<p>Du skrev: <span lang="fr">${esc(svar)}</span></p>`:''}<h2 lang="fr">${esc(k.fr[0])}</h2><p>${esc(k.tips||'')}</p>${k.fr.length>1?`<p class="liten">Går også: <span lang="fr">${k.fr.slice(1,4).map(esc).join(' ')}</span></p>`:''}<p><button type="button" class="lenke" id="hor">Hør den igjen</button>${ok?'':' <button type="button" class="lenke" id="likevel">Svaret mitt var også riktig</button>'}</p>`,'Videre',r);
+    $('#hor').onclick=()=>{stille();si(k.fr[0],{fart:.85})};if($('#likevel'))$('#likevel').onclick=()=>{ok=true;r()}});
+  stille();if(igjen)return ok;planlegg(k,ok);RES.av++;if(ok)RES.rett++;return ok}
+async function repeter(plan){
+  const na=dag(),gamle=Object.values(D.kort).filter(c=>c.neste<=na).sort((a,b)=>a.neste<b.neste?-1:1).slice(0,8).map(c=>c.k),nye=plan.kort.filter(k=>!D.kort[k.fr[0]]).slice(0,Math.max(3,10-gamle.length));
+  const ko=[...gamle,...nye];RES.nye=nye.length;if(!ko.length){await neste('<h2>Ingenting å repetere i dag</h2><p>Kortene dine kommer tilbake når det er på tide.</p>');return}
+  const bom=[];for(let i=0;i<ko.length;i++)if(!await kort(ko[i],i+1,ko.length))bom.push(ko[i]);
+  if(bom.length){await neste(`<h2>${bom.length===1?'Én til':`${bom.length} til`}</h2><p>Du tar det du bommet på én gang til.</p>`);for(let i=0;i<bom.length;i++)await kort(bom[i],i+1,bom.length,true);}}
+
+/* 2 le quai */
+const kl=(s,tale)=>{const [h,m]=new Intl.DateTimeFormat('fr-BE',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Brussels',hourCycle:'h23'}).format(new Date(s*1000)).split(':').map(Number);return tale?(h===0?'minuit':`${h} heure${h===1?'':'s'}`)+(m?` ${m}`:''):`${String(h).padStart(2,'0')}.${String(m).padStart(2,'0')}`};
+const RESERVE=[['Ostende',14,3],['Liège-Guillemins',19,1],['Gand-Saint-Pierre',23,4],['Louvain',27,2],['Anvers-Central',31,5],['Charleroi-Central',36,6],['Namur',41,3]];
+async function avganger(){try{const c=new AbortController();setTimeout(()=>c.abort(),9000);const j=await(await fetch('https://api.irail.be/liveboard/?id=BE.NMBS.008813003&format=json&lang=fr',{signal:c.signal})).json();
+    const l=j.departures.departure.filter(d=>/^\d+$/.test(d.platform)&&d.canceled==='0'&&/^(IC|EC)/.test(d.vehicleinfo?.shortname||'')).map(d=>({til:d.station.split('/')[0].replace(/\s*\(.*?\)/,'').trim(),tid:+d.time,spor:+d.platform,sen:Math.round(d.delay/60)}));
+    const sett=new Set(),u=l.filter(d=>!sett.has(d.til)&&sett.add(d.til));if(u.length>=5)return {ekte:true,l:u}}catch{/* reserve */}
+  const n=Math.floor(Date.now()/6e4)*60;return {ekte:false,l:RESERVE.map(([til,m,spor])=>({til,tid:n+m*60,spor,sen:0}))}}
+const valg=(rett,andre)=>stokk([rett,...stokk([...new Set(andre)].filter(x=>x!==rett)).slice(0,3)]);
+const de=s=>/^[aeiouyhàâéèêîôû]/i.test(s)?`d'${s}`:`de ${s}`;
+function oppgaver(l){const u=stokk(l),[a,b,c]=u,[d,e]=u.slice(3,5).sort((x,y)=>x.tid-y.tid),spor=[1,2,3,4,5,6],ut=[];
+  const annet=x=>stokk(spor.filter(s=>s!==x))[0];
+  const s2=annet(b.spor),for3=[7,9,12,14,18,22][Math.floor(Math.random()*6)];
+  ut.push({t:`Le train à destination ${de(a.til)}, départ prévu à ${kl(a.tid,1)}, partira de la voie ${a.spor}.${a.sen?` Il a actuellement un retard de ${a.sen} minute${a.sen>1?'s':''}.`:''}`,q:`Quelle voie pour ${a.til} ?`,r:String(a.spor),v:valg(String(a.spor),spor.map(String))});
+  ut.push({t:`Attention, changement de voie. Le train de ${kl(b.tid,1)} à destination ${de(b.til)} partira de la voie ${s2}, et non de la voie ${b.spor}.`,q:`Où faut-il aller pour ${b.til} ?`,r:`Voie ${s2}`,v:valg(`Voie ${s2}`,[`Voie ${b.spor}`,...spor.map(x=>`Voie ${x}`)]),dikt:1});
+  ut.push({t:`En raison d'un problème de signalisation, le train à destination ${de(c.til)}, prévu à ${kl(c.tid,1)}, voie ${c.spor}, partira avec environ ${for3} minutes de retard. Veuillez nous excuser pour ce désagrément.`,q:`À quelle heure partira vraiment le train pour ${c.til} ?`,r:kl(c.tid+for3*60),v:valg(kl(c.tid+for3*60),[c.tid,c.tid+(for3+10)*60,c.tid+(for3-5)*60].map(x=>kl(x))),dikt:1});
+  ut.push({t:`Le train de ${kl(d.tid,1)} à destination ${de(d.til)} est supprimé. Les voyageurs à destination ${de(d.til)} sont invités à prendre le train de ${kl(e.tid,1)} vers ${e.til}, voie ${e.spor}, et à changer au prochain arrêt.`,q:`Tu vas à ${d.til}. Quel train prends-tu ?`,r:`${kl(e.tid)}, voie ${e.spor}`,v:valg(`${kl(e.tid)}, voie ${e.spor}`,[`${kl(d.tid)}, voie ${d.spor}`,`${kl(e.tid)}, voie ${annet(e.spor)}`,`${kl(d.tid)}, voie ${e.spor}`]),dikt:1});
+  return ut}
+function spill(fn){const nr=++talenr;return fn(()=>nr===talenr)}
+async function velg({hode,q,v,r,spor,tekst,etter,auto=true}){
+  return new Promise(ferdig=>{let hort=0;vis(`${hode}<div class="lyd"><button type="button" id="spill">Spill av</button><span id="antall" aria-live="polite"></span></div><h2 lang="fr">${esc(q)}</h2><div class="valg">${v.map(x=>`<button type="button" lang="fr">${esc(x)}</button>`).join('')}</div><div id="fasit" aria-live="polite"></div>`,null);
+    const sp=async()=>{stille();hort++;$('#antall').textContent=hort>1?`Hørt ${hort} ganger`:'';await spor()};$('#spill').onclick=sp;if(auto)sp();else{stille();$('#antall').textContent='Spill av hvis du vil høre den igjen'}
+    H.querySelector('.valg').onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const ok=b.textContent===r;H.querySelectorAll('.valg button').forEach(x=>{x.disabled=true;if(x.textContent===r){x.classList.add('rett');x.prepend('✓ ')}else if(x===b){x.classList.add('gal');x.prepend('✗ ')}});stille();stasjon(0);
+      RES.av++;if(ok)RES.rett++;$('#fasit').innerHTML=`<p class="manus" lang="fr">${esc(tekst)}</p>${etter||''}`;K.hidden=false;K.textContent='Videre';K.onclick=()=>{stille();ferdig(ok)}}})}
+async function lytt(plan){
+  vis('<h2>Henter avgangene fra Bruxelles-Central …</h2>');const {ekte,l}=await avganger();
+  await neste(`<h2>Le quai</h2><table class="tavle"><caption>Bruxelles-Central</caption><tbody>${l.slice(0,5).map(d=>`<tr><td>${kl(d.tid)}</td><td lang="fr">${esc(d.til)}</td><td>${d.spor}</td></tr>`).join('')}</tbody></table><p>${ekte?'Dette går fra Brussel akkurat nå.':'Får ikke kontakt med Brussel, så avgangene er oppdiktet.'} Hør på høyttaleren og velg riktig. Den snakker fortere og stasjonen blir mer støyende for hvert opprop.</p>`,'Gå til perrongen');
+  const o=oppgaver(l);for(let i=0;i<o.length;i++){const x=o[i],fart=[.95,1.02,1.08,1.15][i];
+    await velg({hode:`<p class="teller">Opprop ${i+1} av 4</p>`,q:x.q,v:x.v,r:x.r,tekst:x.t,etter:x.dikt&&ekte?'<p class="liten">Toget er ekte. Endringen er diktet opp for øvelsen.</p>':'',
+      spor:()=>spill(async gyldig=>{stasjon([.02,.05,.09,.13][i]);await ding();if(gyldig())await si(x.t,{fart});if(gyldig())stasjon(0)})})}
+  const dl=plan.dialog,tekst=dl.linjer.map(x=>x[1]);
+  for(let i=0;i<dl.sporsmal.length;i++){const [q,v]=dl.sporsmal[i];
+    await velg({hode:`<p class="teller">${esc(dl.tittel)}, spørsmål ${i+1} av ${dl.sporsmal.length}</p>`,q,v:stokk(v),r:v[0],tekst:i===dl.sporsmal.length-1?tekst.join('\n'):'',etter:'',
+      spor:()=>spill(async gyldig=>{for(const [hvem,t] of dl.linjer){if(!gyldig())return;await si(t,hvem==='A'?{hoyde:1.15,stemme:0}:{hoyde:.8,stemme:1,fart:.98});await vent(200)}}),auto:!i})}}
+
+/* 3 snakk */
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+async function snakk(plan){
+  await neste(`<h2>Nå snakker du</h2><p>Tre spørsmål. Svar høyt med to–tre setninger, og ikke skriv først. Nettleseren skriver ned hva den oppfattet.</p><p class="liten">${SR?'I Chrome sendes opptaket vanligvis til Google for å bli til tekst.':'Denne nettleseren kan ikke gjøre tale om til tekst. Svar høyt likevel, og sammenlign med eksempelet.'}</p>`,'Start');
+  for(let i=0;i<plan.snakk.length;i++){const [q,hint,modell]=plan.snakk[i];
+    await new Promise(r=>{let hort='',sr=null,pa=false;
+      vis(`<p class="teller">${i+1} av 3</p><h2 lang="fr">${esc(q)}</h2><p>${esc(hint)}</p><button type="button" id="mic" class="mic" aria-pressed="false">${SR?'Trykk og svar':'Jeg har svart'}</button><p id="hort" class="manus" lang="fr" aria-live="polite"></p><div id="fasit"></div>`,null);si(q);
+      const ferdig=()=>{if($('#modell'))return;const n=hort.trim().split(/\s+/).filter(Boolean).length;if(n)RES.snakket+=n;
+        $('#fasit').innerHTML=`${SR&&n?`<p>${n} ord. ${n<8?'Prøv å si én setning til.':'Les over: er det dette du sa?'}</p>`:''}<h3 id="modell">Slik kunne det låte</h3><p class="manus" lang="fr">${esc(modell)}</p><p><button type="button" class="lenke" id="hor">Hør eksempelet</button></p>`;$('#hor').onclick=()=>{stille();si(modell)};K.hidden=false;K.textContent='Videre';K.onclick=()=>{stille();try{sr?.abort()}catch{/* ferdig */}r()}};
+      $('#mic').onclick=()=>{stille();if(!SR)return ferdig();if(pa){sr.stop();return}
+        hort='';sr=new SR();sr.lang='fr-FR';sr.continuous=true;sr.interimResults=true;pa=true;$('#mic').textContent='Ferdig';$('#mic').setAttribute('aria-pressed','true');$('#hort').textContent='Lytter …';
+        sr.onresult=e=>{hort=[...e.results].map(x=>x[0].transcript).join(' ');if($('#hort'))$('#hort').textContent=hort};
+        sr.onerror=e=>{if($('#hort')&&!hort)$('#hort').textContent=e.error==='not-allowed'?'Mikrofonen er sperret. Slå den på ved adresselinjen, og prøv igjen.':e.error==='no-speech'?'Hørte ingenting. Prøv igjen.':'Talegjenkjenningen svarte ikke. Svar høyt, og sammenlign med eksempelet.'};
+        sr.onend=()=>{pa=false;if(!$('#mic'))return;$('#mic').textContent='Svar på nytt';$('#mic').setAttribute('aria-pressed','false');ferdig()};try{sr.start()}catch{sr.onend()}}})}}
+
+/* 4 skriv */
+const TYPE=[[/AGREEMENT|ACCORD/,'Samsvar i kjønn eller tall'],[/ELISION|APOSTROPHE/,'Apostrof'],[/TYPO(?!GRAPH)|SPELL|ORTHO/,'Stavefeil'],[/CONJUG|VERB/,'Verbform'],[/HOMONYM|CONFUS/,'Ord som forveksles'],[/PONCT|TYPOGRAPH|CASING/,'Tegnsetting']];
+const type=m=>{const c=m.rule.category.id+' '+(m.rule.issueType==='misspelling'?'SPELL':'')+(/apostrophe/i.test(m.message)?' APOSTROPHE':'');return (TYPE.find(([r])=>r.test(c))||[0,'Grammatikk'])[1]};
+async function skriv(plan){
+  const tekst=await new Promise(r=>{vis(`<h2>${esc(plan.skriv[0])}</h2><p>${esc(plan.skriv[1])}</p><label for="t">Teksten din</label><textarea id="t" rows="6" lang="fr" spellcheck="false"></textarea><p class="liten">Teksten sendes til LanguageTool for retting.</p>`,'Rett teksten',()=>{if($('#t').value.trim().split(/\s+/).length<5){$('#varsel').textContent='Skriv litt mer først.';return}$('#varsel').textContent='';r($('#t').value.trim())})});
+  K.disabled=true;K.textContent='Retter …';let m;try{const j=await(await fetch('https://api.languagetool.org/v2/check',{method:'POST',body:new URLSearchParams({text:tekst,language:'fr'})})).json();m=j.matches}catch{await neste('<h2>Retteren svarte ikke</h2><p>Teksten din er ikke rettet i dag. Resten av økta går som vanlig.</p>');return}
+  const store=m.filter(x=>type(x)!=='Tegnsetting');RES.feil+=store.length;
+  let ut='',p=0;for(const x of m){if(x.offset<p)continue;ut+=esc(tekst.slice(p,x.offset))+`<mark>${esc(tekst.substr(x.offset,x.length))}</mark>`;p=x.offset+x.length}ut+=esc(tekst.slice(p));
+  // Setninger med feil som har ett klart forslag, blir nye kort
+  const setn=[...tekst.matchAll(/[^.!?\n]+[.!?]*/g)].map(s=>({a:s.index,b:s.index+s[0].length,s:s[0]}));let nye=0;
+  for(const s of setn){const f=store.filter(x=>x.offset>=s.a&&x.offset+x.length<=s.b&&x.replacements[0]);if(!f.length||f.length>3)continue;let t=s.s;for(const x of [...f].reverse())t=t.slice(0,x.offset-s.a)+x.replacements[0].value+t.slice(x.offset-s.a+x.length);t=t.trim();if(D.kort[t])continue;D.kort[t]={k:{no:`Rett setningen: ${s.s.trim()}`,fr:[t],tips:f.map(x=>`${type(x)}: ${x.message}`).join(' ')},t:-1,neste:pluss(1)};nye++}
+  lagre();
+  await neste(`<h2>${store.length?`${store.length} ting å se på`:'Ingen feil funnet'}</h2><p class="manus" lang="fr">${ut}</p>${m.length?`<ul class="feil">${m.map(x=>`<li><strong>${type(x)}</strong><br><span lang="fr">${esc(x.message)}</span>${x.replacements[0]?`<br>Forslag: <b lang="fr">${esc(x.replacements[0].value)}</b>`:''}</li>`).join('')}</ul>`:''}<p class="liten">${nye?`${nye===1?'Én setning':`${nye} setninger`} kommer tilbake som repetisjon i morgen. `:''}Retteren finner grammatikkfeil, men ikke alltid fransk som bare høres rart ut.</p>`)}
+
+/* 5 les */
+async function ordbok(o){const slag=async w=>{const j=await(await fetch(`https://fr.wiktionary.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&titles=${encodeURIComponent(w)}&format=json&origin=*`)).json();const t=Object.values(j.query.pages)[0].extract;if(!t)return null;
+    const fr=(t.match(/== Français ==([\s\S]*?)(?=\n== [^=]|$)/)||[])[1]||'';const m=[...fr.matchAll(/\n=== ((?:Forme d|Nom|Verbe|Adjectif|Adverbe|Prép|Conj|Pron|Article|Interj|Locution)[^=]*?) ===\n([\s\S]*?)(?=\n===? |$)/g)][0];if(!m)return null;
+    const l=m[2].split('\n').map(s=>s.trim()).filter(Boolean).filter(s=>!/\\[^\\]+\\|— \(/.test(s)&&s.length>3);return {slag:m[1].trim(),def:l[0]||''}};
+  for(const w of [o.toLowerCase(),o]){const r=await slag(w);if(r){const g=r.def.match(/(?:du verbe|Pluriel de|Féminin(?: singulier| pluriel)? de|pluriel de) ([\p{L}’'-]+)/u);if(g){const b=await slag(g[1]).catch(()=>null);if(b)return {...b,grunn:g[1],form:r.def}}return r}}return null}
+async function les(){
+  vis('<h2>Henter nyheter fra Belgia …</h2>');let sak;try{const x=new DOMParser().parseFromString(await(await fetch('https://rss.rtbf.be/article/rss/highlight_rtbf_info.xml')).text(),'text/xml');const l=[...x.querySelectorAll('item')].map(i=>({t:i.querySelector('title').textContent.trim(),d:(i.querySelector('description')?.textContent||'').replace(/<[^>]+>/g,'').trim(),u:i.querySelector('link').textContent.trim()})).filter(s=>!/\b(morts?|décédée?s?|tuée?s?|meurtre|viol|attentat)\b/i.test(s.t));sak=l[0]}catch{/* under */}
+  if(!sak){await neste('<h2>Ingen nyheter i dag</h2><p>RTBF svarte ikke. Økta er ferdig likevel.</p>');return}
+  const ord=s=>esc(s).replace(/[\p{L}][\p{L}-]*/gu,(w,i,hel)=>w.length<4||hel[i-1]==='&'?w:`<button type="button" class="ord">${w}</button>`);
+  await new Promise(r=>{vis(`<p class="teller">RTBF i dag</p><h2 lang="fr">${ord(sak.t)}</h2><p class="manus" lang="fr">${ord(sak.d)}</p><p class="liten">Trykk på et ord du ikke kan.</p><div id="def" class="def" aria-live="polite"></div><p><button type="button" class="lenke" id="hor">Hør overskriften</button> ${/^https:\/\/(www\.)?rtbf\.be\//.test(sak.u)?`<a href="${esc(sak.u)}" target="_blank" rel="noopener">Les saken hos RTBF</a>`:''}</p>`,'Fullfør økta',r);$('#hor').onclick=()=>{stille();si(sak.t,{fart:.95})};
+    let nr=0;H.onclick=async e=>{const b=e.target.closest('.ord');if(!b)return;const n=++nr,w=b.textContent;$('#def').innerHTML=`<p><b lang="fr">${esc(w)}</b> …</p>`;si(w);let d=null;try{d=await ordbok(w)}catch{/* under */}if(n!==nr||!$('#def'))return;
+      $('#def').innerHTML=d?`<p><b lang="fr">${esc(d.grunn||w)}</b> <span lang="fr">${esc(d.slag.toLowerCase())}</span><br><span lang="fr">${esc(d.def)}</span></p><button type="button" class="lenke" id="ta">Legg til i repetisjon</button>`:`<p>Fant ikke «${esc(w)}» i ordboka.</p>`;
+      if(d)$('#ta').onclick=()=>{const o=d.grunn||w.toLowerCase();D.kort[o]??={k:{no:`Hvilket ord? ${d.def}`,fr:[o],tips:`Fra RTBF: ${sak.t}`},t:-1,neste:pluss(1)};lagre();$('#ta').outerHTML='<p>✓ Kommer i morgen</p>'}}});H.onclick=null;stille()}
+
+/* økta */
+async function okt(){
+  const plan=DAGER[D.okter.length%DAGER.length];Object.assign(RES,{rett:0,av:0,snakket:0,feil:0,nye:0});const t0=Date.now();D.start??=dag();lagre();document.body.classList.add('iokt');
+  for(const [i,f] of [repeter,lytt,snakk,skriv,les].entries()){her=i;linje();await f(plan)}
+  her=5;linje();const na=dag();const min=Math.max(1,Math.round((Date.now()-t0)/6e4));if(!D.okter.some(o=>o.d===na))D.okter.push({d:na,min,rett:RES.rett,av:RES.av,ord:RES.snakket,feil:RES.feil});lagre();
+  const iMorgen=Object.values(D.kort).filter(c=>c.neste<=pluss(1)).length;
+  await neste(`<h2>Endestasjon</h2><dl class="tall"><dt>Tid</dt><dd>${min} min</dd><dt>Riktige svar</dt><dd>${RES.rett} av ${RES.av}</dd><dt>Ord du sa høyt</dt><dd>${RES.snakket}</dd><dt>Skrivefeil funnet</dt><dd>${RES.feil}</dd><dt>Kort i morgen</dt><dd>${iMorgen}</dd></dl>${prove()}`,'Til forsiden');hjem()}
+function prove(){const s=D.start||dag(),d=D.okter.filter(o=>o.d>=s);return `<section class="prove"><h3>De første 14 dagene</h3><div class="rute" role="img" aria-label="${d.length} økter av 14 dager">${Array.from({length:14},(_,i)=>{const x=new Date(s+'T12:00:00');x.setDate(x.getDate()+i);const k=dag(x),ok=D.okter.some(o=>o.d===k);return `<span class="${ok?'ok':k===dag()?'idag':''}">${ok?'✓':x.getDate()}</span>`}).join('')}</div><p>Kommer du til ti av fjorten dager, sitter vanen.</p></section>`}
+function hjem(){stille();stasjon(0);her=-1;linje();document.body.classList.remove('iokt');const p=DAGER[D.okter.length%DAGER.length],gjort=D.okter.some(o=>o.d===dag());
+  vis(`<h2>${gjort?'Ferdig for i dag':esc(p.tema)}</h2><p>${gjort?'Kom tilbake i morgen. Vil du ha mer, kan du ta en økt til, men den teller ikke som en ny dag.':'Fransk på mellomnivå, B1. Fem stopp på rundt et kvarter: repeter, lytt, snakk, skriv og les. Ha lyden på, og sitt et sted du kan snakke høyt.'}</p>${stemmer.length||!('speechSynthesis' in window)?'':'<p id="ingen" class="liten"></p>'}${prove()}<p class="liten kilder">Togene kommer fra <a href="https://irail.be/">iRail</a>, nyhetene fra <a href="https://www.rtbf.be/">RTBF</a>, rettingen fra <a href="https://languagetool.org/">LanguageTool</a> og ordforklaringene fra <a href="https://fr.wiktionary.org/">Wiktionnaire</a> (CC BY-SA). Fremgangen lagres bare i denne nettleseren.</p>`,gjort?'Ta en økt til':'Start økta',okt);
+  setTimeout(()=>{if(!stemmer.length&&$('#ingen'))$('#ingen').textContent='Fant ingen fransk stemme i nettleseren. Bruk Chrome, ellers kan lytteøvelsene bli stumme.'},2500)}
+hjem();
+</script>
+<!-- besøksmåler -->
+<script>
+/* Besøksmåler (2026-10-03) → egen Worker, samme personvernmønster som web-vitals: ingen cookies,
+   ingen id, ingen IP lagres. Egen trafikk: åpne evers.no/?nostats én gang per nettleser
+   (huskes lokalt); ?stats=on slår måling på igjen. Oversikt: finance-proxy /stats (privat). */
+(function(){try{
+var q=location.search,ls=null;try{ls=window.localStorage}catch(e){}
+if(ls){try{if(/[?&]nostats\b/.test(q))ls.setItem('ve-nostats','1');else if(/[?&]stats=on\b/.test(q))ls.removeItem('ve-nostats');if(ls.getItem('ve-nostats'))return}catch(e){}}
+if(navigator.webdriver||!navigator.sendBeacon)return;
+var h=function(x){return x.replace(/^www\./,'')},ref=document.referrer,r='',ext=0;
+if(ref){try{var u=new URL(ref);if(h(u.hostname)!==h(location.hostname)){r=h(u.hostname);ext=1}}catch(e){}}
+var m=q.match(/[?&]ref=([\w-]{1,32})/);
+var b=JSON.stringify({p:''+location.pathname,r:r,e:(!ref||ext)?1:0,s:m?m[1]:''});
+var send=function(){try{navigator.sendBeacon('https://finance-proxy.valiantevers1809.workers.dev/hit',new Blob([b],{type:'text/plain'}))}catch(e){}};
+if(document.prerendering)document.addEventListener('prerenderingchange',send,{once:true});else send();
+}catch(e){}})();
+</script>
+</body></html>

@@ -28,6 +28,7 @@ URLMAP = {
     "/aksjeskatt/": ["aksjeskatt"],
     "/klima/": ["klima"],
     "/dagen/": ["dagen"],
+    "/quinze/": ["quinze"],
     "/osebx/": None,
     "/renteriket/": None,
     "/renteriket/laerer.html": None,
