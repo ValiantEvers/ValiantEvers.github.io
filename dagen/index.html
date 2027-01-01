@@ -34,9 +34,9 @@ button.lenke{background:none;border:0;color:inherit;text-decoration:underline;pa
 .blad{position:relative;z-index:1;background:var(--papir);padding:30px 32px 22px;text-align:center;border:1.5px solid var(--blekk);border-top:0}
 .mnd{display:flex;justify-content:space-between;font-size:25px;font-weight:600}
 .tall{font:400 clamp(210px,31vw,390px)/.86 Fat,serif;letter-spacing:-.045em;margin:20px 0 26px -.04em}.son{color:var(--rod)}
-.dag{font:400 46px/1.1 Fat,serif}.navn{font-size:20px;margin-top:6px}
+.dag{font:400 46px/1.1 Fat,serif}.navn{font-size:20px;line-height:30px;height:30px;margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .fot{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1.5px solid var(--blekk);margin-top:22px;padding-top:14px;font-variant-numeric:tabular-nums}
-.m{display:flex;gap:8px;align-items:center}
+.fot{height:41px;white-space:nowrap}.m{display:flex;gap:8px;align-items:center}#siden{white-space:nowrap}.knapper button{touch-action:manipulation}
 .revet{position:absolute;inset:26px 0 auto;z-index:2;transform-origin:20% 0;animation:riv .75s cubic-bezier(.5,0,.8,.6) forwards;pointer-events:none}
 @keyframes riv{25%{transform:rotateX(-24deg) rotate(2deg)}to{transform:translate(-90px,110vh) rotate(-22deg);opacity:.6}}
 .knapper{display:flex;gap:10px;align-items:center;margin-top:30px;flex-wrap:wrap}.knapper span{margin-left:auto;font-weight:600}
@@ -54,6 +54,7 @@ figure img{display:block;width:100%;height:auto;max-height:520px;object-fit:cove
 section.ord{margin-top:72px}#ordene{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:36px 48px;margin-top:16px}#ordene p{min-height:3em}#ordene svg{width:100%;display:block;margin-top:8px}
 section.v{margin-top:72px}dl{display:grid;grid-template-columns:210px minmax(0,62ch);gap:12px 28px;border-top:1.5px solid var(--blekk);padding-top:18px}dt{font-weight:700}
 footer{margin-top:72px;padding-bottom:44px}footer p{max-width:80ch}
+@media(max-width:400px){.fot{font-size:15px;gap:6px}}
 @media(max-width:820px){.ve-hjem{padding:0 18px}header{padding-top:14px}.felt{position:static}.panel{left:18px;right:18px;width:auto;max-width:420px;top:calc(100% - 8px)}#forslag{gap:0 20px}.topp,.rad{grid-template-columns:1fr;gap:44px}main,header,footer{padding-left:18px;padding-right:18px}.tall{font-size:62vw}.blad{padding:26px 20px 18px}#avis{min-height:0}#sokboks{padding:26px 20px}dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:14px}.rad,#sokboks,section.ord,section.v{margin-top:56px}}
 @media(prefers-reduced-motion:reduce){.revet{display:none}body{transition:none}}
 </style></head><body>
@@ -117,14 +118,14 @@ function blad(){
   <p class="tall${son?' son':''}">${d.getUTCDate()}</p><p class="dag${son?' son':''}">${stor(UKE[d.getUTCDay()])}</p>
   <p class="navn" id="navn">&nbsp;</p>
   <div class="fot"><span id="sol">Uke ${ukenr(d)}</span><span class="m">${maneSvg(m)} ${stor(m.navn)}</span></div>`;
-  $('#dato').textContent=skriv(S.dato);$('#sted').textContent=S.sted.name;
+  $('#sted').textContent=S.sted.name;$('#dato').textContent=skriv(S.dato);if(S.sted!==malt)laasHoyde();
   const n=Math.round((utc(idag())-d)/864e5);
   $('#siden').textContent=n>0?`${nr(n)} dager siden`:n===0?'I dag':'Ikke kommet ennå';
   $('#neste').disabled=S.dato>=idag();$('#forrige').disabled=S.dato<=TIDLIGST; document.title=`${skriv(S.dato)} – Dagen`;
   try{history.replaceState(null,'',`#${S.dato}/${encodeURIComponent(S.sted.name)}`)}catch{/* forhåndsvisninger nekter */}
   document.querySelectorAll('#forslag [data-dato]').forEach(k=>k.setAttribute('aria-pressed',k.dataset.dato===S.dato));
 }
-function riv(){const b=$('#blad'),k=b.cloneNode(true);k.removeAttribute('id');k.querySelectorAll('[id]').forEach(e=>e.removeAttribute('id'));k.setAttribute('aria-hidden','true');
+function riv(){document.querySelectorAll('.revet').forEach(e=>e.remove());const b=$('#blad'),k=b.cloneNode(true);k.removeAttribute('id');k.querySelectorAll('[id]').forEach(e=>e.removeAttribute('id'));k.setAttribute('aria-hidden','true');
   k.classList.add('revet');b.parentNode.append(k);k.addEventListener('animationend',()=>k.remove());setTimeout(()=>k.remove(),1200)}
 
 /* ---------- vær ---------- */
@@ -261,9 +262,15 @@ function visVerden(v){
   $('#verden').innerHTML=r.length?`<dl>${r.join('')}</dl>`:'<p>Ingenting registrert om denne dagen.</p>'}
 
 /* ---------- styring ---------- */
-async function last(){
-  const min=++runde,ny=()=>min===runde;blad();A=null;$('#sokboks').hidden=true;$('#avisvalg').textContent='';
+// Setningen får alltid plass til den lengste datoen, så knappene under ikke flytter seg når datoen byttes
+let malt=null;
+function laasHoyde(){const s=$('.sporsmal'),d=$('#dato'),t=d.textContent;s.style.minHeight='';let h=0;for(const x of ['28. september 2000','28. desember 2000']){d.textContent=x;h=Math.max(h,s.offsetHeight)}d.textContent=t;s.style.minHeight=h+'px';malt=S.sted}
+addEventListener('resize',laasHoyde);document.fonts?.ready.then(laasHoyde);
+const FELT=['#avis','#vaer','#maleri','#ordene','#verden'];
+async function last(vent=0){
+  const min=++runde,ny=()=>min===runde;for(const i of FELT)$(i).style.minHeight=$(i).offsetHeight+'px';blad();A=null;$('#sokboks').hidden=true;$('#avisvalg').textContent='';
   $('#avis').innerHTML='<p class="tom">Leter i avisarkivet …</p>';for(const i of ['#vaer','#maleri','#ordene','#verden'])$(i).innerHTML='<p class="venter">Henter …</p>';
+  if(vent){await new Promise(r=>setTimeout(r,vent));if(!ny())return}
   const feil=i=>e=>{console.warn(i,e);if(ny())$(i).innerHTML='<p>Kilden svarte ikke. <button type="button" class="lenke" data-igjen>Prøv igjen</button></p>'};
   const v=vaer().catch(e=>{feil('#vaer')(e);return undefined});
   await Promise.allSettled([
@@ -272,7 +279,7 @@ async function last(){
     hentAvis().then(a=>{if(ny()){A=a;visAvis()}}).catch(feil('#avis')),
     ordene().then(w=>{if(ny())visOrd(w)}).catch(feil('#ordene')),
     verden().then(x=>{if(ny())visVerden(x)}).catch(feil('#verden'))]);
-  if(!ny())return;document.body.dataset.klar=S.dato;
+  if(!ny())return;await $('#avis img')?.decode().catch(()=>{});if(!ny())return;for(const i of FELT)$(i).style.minHeight='';document.body.dataset.klar=S.dato;
   $('#uten').hidden=document.querySelectorAll('main [data-igjen]').length<5;
 }
 async function steder(n){const j=await hent(`https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(n)}&count=10&language=nb`);const l=j.results||[];return [...l.filter(x=>x.country_code==='NO'),...l.filter(x=>x.country_code!=='NO')]}
@@ -322,8 +329,8 @@ $('#steder').onclick=e=>{const k=e.target.closest('[data-i]');if(k)velgSted(tref
 document.addEventListener('pointerdown',e=>{if(!e.target.closest('.felt'))lukk()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')lukk(true);
   if((e.key==='ArrowLeft'||e.key==='ArrowRight')&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!e.shiftKey&&!e.target.closest('input,select,.panel')){const k=$(e.key==='ArrowLeft'?'#forrige':'#neste');if(!k.disabled)k.click()}});
-$('#neste').onclick=()=>{riv();avisEtter=false;S.dato=flytt(S.dato,1);last()};
-$('#forrige').onclick=()=>{avisEtter=false;S.dato=flytt(S.dato,-1);last()};
+$('#neste').onclick=()=>{riv();avisEtter=false;S.dato=flytt(S.dato,1);last(300)};
+$('#forrige').onclick=()=>{avisEtter=false;S.dato=flytt(S.dato,-1);last(300)};
 $('#forslag').innerHTML=FORSLAG.map(([n,d,e])=>`<button type="button" data-dato="${d}"${e?' data-etter':''} title="${skriv(d)}">${n} <span>${d.slice(0,4)}</span></button>`).join('')+'<button type="button" data-tilfeldig>Tilfeldig dag</button>';
 $('#forslag').onclick=e=>{const k=e.target.closest('button');if(!k)return;
   if('tilfeldig' in k.dataset){const a=+utc('1945-01-01'),z=+utc('2005-12-31');avisEtter=false;S.dato=tilIso(new Date(a+Math.floor(Math.random()*((z-a)/864e5+1))*864e5))}
