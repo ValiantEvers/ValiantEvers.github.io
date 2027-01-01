@@ -10,6 +10,8 @@
 // engelske teksten: det er ordene leseren møter hos NAV og i lønnsslippen.
 import { createContext, useContext, type ReactNode } from 'react'
 
+import { TAX_YEAR } from './tax'
+
 export type Lang = 'no' | 'en'
 const NOEKKEL = 've-lang'
 
@@ -64,7 +66,7 @@ const no = {
   etterSkatt: '(etter skatt, forenklet estimat)',
   garantipensjon: '(garantipensjon)',
   bruttoForklaring:
-    'Brutto = før skatt. Netto er et grovt estimat basert på 2026-satser og forutsetter at hele pensjonen tas ut samme år.',
+    `Brutto = før skatt. Netto er et grovt estimat basert på ${TAX_YEAR}-satser og forutsetter at hele pensjonen tas ut samme år.`,
 
   // kilder
   kilde: {
@@ -208,7 +210,7 @@ const en: Tekster = {
   etterSkatt: '(simplified estimate)',
   garantipensjon: '(guarantee pension)',
   bruttoForklaring:
-    'Gross = before tax. The after-tax figure is a rough estimate based on 2026 rates and assumes the whole pension is drawn in the same year.',
+    `Gross = before tax. The after-tax figure is a rough estimate based on ${TAX_YEAR} rates and assumes the whole pension is drawn in the same year.`,
 
   kilde: {
     folketrygd: 'National Insurance',

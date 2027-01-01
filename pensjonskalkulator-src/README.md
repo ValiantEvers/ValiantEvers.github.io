@@ -53,20 +53,20 @@ De viktigste antakelsene:
 
 ## Skattemodell
 
-Modellen i `src/lib/tax.ts` er kalibrert mot **2026-satser** (inkludert revidert budsjett
-juni 2026, som endret skattefradraget for pensjonsinntekt) og dekker:
+Modellen i `src/lib/tax.ts` er kalibrert mot **2027-satser** (vedtatt av Stortinget
+2026-12-14; sjekk revidert budsjett i juni) og dekker:
 
 - Alminnelig inntekt 22 % på pensjonsinntekt etter minstefradrag og personfradrag
-- Trygdeavgift 5,1 % på pensjon (vs 7,6 % på lønn), med 25 %-opptrappingsregel
+- Trygdeavgift 5,1 % på pensjon (vs 7,5 % på lønn), med 25 %-opptrappingsregel
   rett over nedre grense
-- Trinnskatt (5 brakketter, 1,7–17,8 %)
-- Skattefradrag for pensjonsinntekt (maks 39 100, to-trinns nedtrapping)
+- Trinnskatt (5 brakketter, 1,7–17,9 %)
+- Skattefradrag for pensjonsinntekt (maks 40 750, to-trinns nedtrapping)
 - ASK beskattes separat som aksjegevinst, 37,84 % på gevinst-andelen
 
 Skatten anvendes på **real** (dagens kjøpekraft) pensjonsinntekt, ikke
 nominell. Det forutsetter at skattebraktene justeres med inflasjon i takt
 med pensjonen — en standard antakelse for langsiktig pensjonsmodellering.
-Uten dette ville en pensjon på X real i 2063 blitt beskattet med 2026-brakter
+Uten dette ville en pensjon på X real i 2063 blitt beskattet med 2027-brakter
 på sin nominelle verdi, som ville overestimert skatten dramatisk (bracket creep).
 
 Før produksjon: verifiser mot siste statsbudsjett på
