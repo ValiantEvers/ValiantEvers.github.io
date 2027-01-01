@@ -82,3 +82,8 @@ curl -fsSL "https://github.com/google/fonts/raw/main/ofl/notosansjp/NotoSansJP%5
 
 (Run from the repo root. The latin families need no regeneration — they carry Google's full
 latin/latin-ext subsets.)
+
+## Dagen
+
+`abril-fatface-latin.woff2` og `familjen-grotesk-latin.woff2` brukes bare av `dagen/`. Hentet fra
+`@fontsource/abril-fatface` og `@fontsource-variable/familjen-grotesk` (begge SIL OFL 1.1), bare latin.

@@ -27,6 +27,7 @@ URLMAP = {
     "/personligokonomi/": ["personligokonomi"],
     "/aksjeskatt/": ["aksjeskatt"],
     "/klima/": ["klima"],
+    "/dagen/": ["dagen"],
     "/osebx/": None,
     "/renteriket/": None,
     "/renteriket/laerer.html": None,

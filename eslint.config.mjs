@@ -22,6 +22,7 @@ const VANILLA_PAGES = [
   "prosjekter/masteroppgave/index.html",
   "prosjekter/efaktura-radar/index.html",
   "klima/index.html",
+  "dagen/index.html",
   "formuessamtalen/index.html",
 ];
 

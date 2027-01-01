@@ -1,0 +1,351 @@
+<!DOCTYPE html><html lang="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dagen · Valiant Evers</title>
+<meta name="description" content="Velg en dato og se forsiden på lokalavisen, været, et maleri fra årstiden og ordene folk brukte da.">
+<meta property="og:type" content="website"><meta property="og:title" content="Dagen"><meta property="og:description" content="Velg en dato og se forsiden på lokalavisen, været, et maleri fra årstiden og ordene folk brukte da."><meta property="og:url" content="https://www.evers.no/dagen/"><meta property="og:image" content="https://www.evers.no/og-image.png">
+<link rel="canonical" href="https://www.evers.no/dagen/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<style>@font-face{font-family:Fat;font-weight:400;font-display:swap;src:url(/fonts/abril-fatface-latin.woff2) format('woff2')}
+@font-face{font-family:Grotesk;font-weight:400 700;font-display:swap;src:url(/fonts/familjen-grotesk-latin.woff2) format('woff2')}
+:root{--himmel:#b9c3cc;--blekk:#14213d;--papir:#fff;--rod:#b3261e}
+*{box-sizing:border-box}body{margin:0;background:var(--himmel);color:var(--blekk);font:17px/1.5 Grotesk,system-ui,sans-serif;transition:background .8s}
+p,h1,h2,h3,dl,dd,figure{margin:0}a{color:inherit;text-underline-offset:3px}:focus-visible{outline:3px solid var(--blekk);outline-offset:3px}
+main,header,footer{max-width:1180px;margin:auto;padding:0 28px}
+.ve-hjem{display:flex;align-items:center;gap:14px;height:44px;max-width:1180px;margin:auto;padding:0 28px;font-size:14px}.ve-hjem a{display:inline-flex;align-items:center;height:44px;text-decoration:none}.ve-hjem a:hover{text-decoration:underline}.ve-logo{width:100px;height:14px;background:currentColor;-webkit-mask:url(/evers.svg) left center/contain no-repeat;mask:url(/evers.svg) left center/contain no-repeat}
+header{padding-top:26px;padding-bottom:20px;position:relative;z-index:10}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.sporsmal{font:400 clamp(33px,5vw,60px)/1.16 Fat,serif;text-wrap:balance}
+form{display:flex;flex-wrap:wrap;gap:10px;align-items:end}label{font-size:15px}
+input,select,button{font:inherit;color:inherit;background:var(--papir);border:1.5px solid var(--blekk);border-radius:3px;padding:8px 12px;min-height:44px}
+button{background:var(--blekk);color:#fff;cursor:pointer;font-weight:600}button:disabled{opacity:.4;cursor:default}
+button.lenke{background:none;border:0;color:inherit;text-decoration:underline;padding:0;min-height:0}
+#feil{flex-basis:100%;font-weight:600}#feil:empty{display:none}
+.felt{position:relative;display:inline-block}.felt>button{all:unset;cursor:pointer;border-bottom:4px solid var(--blekk);line-height:1.02;transition:background .15s}.felt>button:hover,.felt>button[aria-expanded=true]{background:#fff}.felt>button:focus-visible{outline:3px solid var(--blekk);outline-offset:4px}
+.panel{position:absolute;left:0;top:calc(100% + 12px);z-index:20;display:block;width:376px;background:#fff;border:1.5px solid var(--blekk);padding:20px;font:400 17px/1.4 Grotesk,sans-serif;text-wrap:wrap}.panel[hidden]{display:none}
+.panel form{display:grid;gap:6px}.linje{display:flex;gap:8px}.linje input{flex:1;min-width:0}#stedsok{width:100%}
+.arrad{display:grid;grid-template-columns:48px 1fr 48px;gap:8px;margin-top:18px}.arrad input{text-align:center;font:400 30px/1 Fat,serif;border:0;padding:0;-moz-appearance:textfield;min-width:0}.arrad input::-webkit-inner-spin-button{display:none}.arrad button{background:none;color:inherit;font-size:22px;padding:0}
+#skyv{width:100%;min-height:32px;padding:0;border:0;accent-color:var(--blekk);margin:6px 0}
+.mnder{display:grid;grid-template-columns:repeat(6,1fr);gap:4px}.dager{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;margin-top:14px;text-align:center}.dager span{font-size:14px;padding:4px 0}
+.mnder button,.dager button{background:none;border:0;color:inherit;font-weight:400;padding:0;min-height:40px;font-variant-numeric:tabular-nums}.mnder button:hover,.dager button:hover{background:#dfe6ec}.mnder button[aria-pressed=true],.dager button[aria-pressed=true]{background:var(--blekk);color:#fff;font-weight:700}
+#steder{list-style:none;margin:10px 0 0;padding:0}#steder button{width:100%;text-align:left;background:none;color:inherit;border:0;font-weight:400;padding:8px 10px}#steder button:hover,#steder button:focus-visible{background:#dfe6ec}
+#forslag{display:flex;flex-wrap:wrap;gap:0 24px;margin-bottom:26px}#forslag button{background:none;border:0;color:inherit;font-weight:600;padding:0;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:5px}#forslag span{font-weight:400}#forslag button:hover{text-decoration-thickness:3px}#forslag button[aria-pressed=true]{text-decoration-thickness:4px}
+#uten{background:#fff;border:1.5px solid var(--blekk);padding:18px 20px;margin-bottom:28px;max-width:75ch}
+.topp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.blokk{position:relative;perspective:1400px;padding-top:26px}
+.blokk:before{content:"";position:absolute;inset:0 0 auto;height:30px;background:var(--blekk);border-radius:4px 4px 0 0;z-index:3}
+.blokk:after{content:"";position:absolute;left:8px;right:8px;top:40px;bottom:-9px;background:#fff;box-shadow:0 4px 0 -1px #dfe4ea,0 5px 0 -1px var(--blekk);z-index:0;opacity:.75}
+.blad{position:relative;z-index:1;background:var(--papir);padding:30px 32px 22px;text-align:center;border:1.5px solid var(--blekk);border-top:0}
+.mnd{display:flex;justify-content:space-between;font-size:25px;font-weight:600}
+.tall{font:400 clamp(210px,31vw,390px)/.86 Fat,serif;letter-spacing:-.045em;margin:20px 0 26px -.04em}.son{color:var(--rod)}
+.dag{font:400 46px/1.1 Fat,serif}.navn{font-size:20px;margin-top:6px}
+.fot{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1.5px solid var(--blekk);margin-top:22px;padding-top:14px;font-variant-numeric:tabular-nums}
+.m{display:flex;gap:8px;align-items:center}
+.revet{position:absolute;inset:26px 0 auto;z-index:2;transform-origin:20% 0;animation:riv .75s cubic-bezier(.5,0,.8,.6) forwards;pointer-events:none}
+@keyframes riv{25%{transform:rotateX(-24deg) rotate(2deg)}to{transform:translate(-90px,110vh) rotate(-22deg);opacity:.6}}
+.knapper{display:flex;gap:10px;align-items:center;margin-top:30px;flex-wrap:wrap}.knapper span{margin-left:auto;font-weight:600}
+#forrige{background:none;color:inherit}
+#avis{min-height:420px}#avis img{display:block;width:100%;height:auto;max-height:820px;object-fit:contain;object-position:top;border:1.5px solid var(--blekk);background:#fff}
+#avis a{display:block}.tom{background:rgba(255,255,255,.55);padding:32px}
+#avisvalg{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}#avisvalg select{max-width:100%}
+#sokboks{margin-top:72px;background:var(--blekk);color:#fff;padding:34px 36px}
+#sokboks h2{margin-bottom:14px}#sokboks input{color:var(--blekk);flex:1 1 200px;max-width:340px;border-color:#fff}#sokboks button{background:#f6d77a;color:var(--blekk);border-color:#f6d77a}
+#sokboks :focus-visible{outline-color:#fff}#soksvar{margin-top:16px;min-height:1.5em;font-size:20px}
+h2{font:400 30px/1.15 Fat,serif;margin-bottom:10px}h3{font:400 34px/1.1 Fat,serif}
+.rad{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;margin-top:72px;align-items:start}
+.stort{font-size:25px;font-weight:600}.liten,footer{font-size:15px}svg text{font:600 15px Grotesk,sans-serif;fill:var(--blekk)}#ordene svg text{font-size:11px}#vaer svg{display:block;width:100%;margin-top:18px}
+figure img{display:block;width:100%;height:auto;max-height:520px;object-fit:cover;border:1.5px solid var(--blekk)}figcaption{margin-top:10px}
+section.ord{margin-top:72px}#ordene{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:36px 48px;margin-top:16px}#ordene p{min-height:3em}#ordene svg{width:100%;display:block;margin-top:8px}
+section.v{margin-top:72px}dl{display:grid;grid-template-columns:210px minmax(0,62ch);gap:12px 28px;border-top:1.5px solid var(--blekk);padding-top:18px}dt{font-weight:700}
+footer{margin-top:72px;padding-bottom:44px}footer p{max-width:80ch}
+@media(max-width:820px){.ve-hjem{padding:0 18px}header{padding-top:14px}.felt{position:static}.panel{left:18px;right:18px;width:auto;max-width:420px;top:calc(100% - 8px)}#forslag{gap:0 20px}.topp,.rad{grid-template-columns:1fr;gap:44px}main,header,footer{padding-left:18px;padding-right:18px}.tall{font-size:62vw}.blad{padding:26px 20px 18px}#avis{min-height:0}#sokboks{padding:26px 20px}dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:14px}.rad,#sokboks,section.ord,section.v{margin-top:56px}}
+@media(prefers-reduced-motion:reduce){.revet{display:none}body{transition:none}}
+</style></head><body>
+<nav class="ve-hjem" aria-label="evers.no"><a href="/" aria-label="evers.no, forsiden"><span class="ve-logo"></span></a><a href="/prosjekter/">alle prosjekter.</a></nav>
+<header><h1 class="vh">Dagen</h1><div class="sporsmal">Hvordan var <span class="felt"><button type="button" id="dato" aria-haspopup="dialog" aria-expanded="false" aria-controls="datopanel"></button><span class="panel" id="datopanel" role="dialog" aria-label="Velg dato" hidden>
+<form id="skrivform"><label for="skriv">Skriv en dato</label><span class="linje"><input id="skriv" placeholder="21.7.1969" autocomplete="off"><button>Vis</button></span><span id="feil" role="alert"></span></form>
+<span class="arrad"><button type="button" id="arned" aria-label="Året før">−</button><input type="number" id="ar" min="1800" aria-label="År"><button type="button" id="aropp" aria-label="Året etter">+</button></span>
+<input type="range" id="skyv" min="1900" aria-label="Dra for å velge år">
+<span class="mnder" id="mnder"></span><span class="dager" id="dager"></span></span></span>
+i <span class="felt"><button type="button" id="sted" aria-haspopup="dialog" aria-expanded="false" aria-controls="stedpanel"></button><span class="panel" id="stedpanel" role="dialog" aria-label="Velg sted" hidden><form id="stedform"><label for="stedsok">Søk etter et sted</label><input id="stedsok" autocomplete="off" placeholder="By eller tettsted"></form><ul id="steder" aria-live="polite"></ul></span></span>?</div></header>
+<main><nav id="forslag" aria-label="Forslag til datoer"></nav><p id="uten" role="alert" hidden><strong>Siden får ikke kontakt med nettet her.</strong> Det er vanlig i en forhåndsvisning. Åpne siden i en vanlig nettleserfane, så kommer avisen, været og resten.</p><div class="topp"><div><div class="blokk"><div class="blad" id="blad"></div></div><div class="knapper"><button id="forrige" type="button">Forrige dag</button><button id="neste" type="button">Neste dag</button><span id="siden"></span></div></div>
+<div><div id="avis"></div><div id="avisvalg"></div></div></div>
+<section id="sokboks" hidden><h2>Sto det i avisen <span id="avisdato"></span>?</h2><form id="sokform"><input id="ord" aria-label="Ord eller navn" placeholder="Ord eller navn"><button>Søk i avisene</button></form><p id="soksvar" role="status">​</p></section>
+<div class="rad"><section id="vaer"></section><section id="maleri"></section></div>
+<section class="ord"><h2>Ordene i bøkene det året</h2><div id="ordene"></div></section>
+<section class="v"><h2>Ellers den dagen</h2><div id="verden"></div></section></main>
+<footer><p>Forsidene vises uendret og uten inntekt. Aviser og ordkurver: Nasjonalbiblioteket. Avissidene er lisensiert CC BY-NC-ND. Vær: <a href="https://open-meteo.com/">Open-Meteo</a> (CC BY 4.0), beregnet av en værmodell og ikke målt på stedet. Maleri: Statens Museum for Kunst. Hendelser: Wikipedia (CC BY-SA) og Wikidata. Prisvekst: Statistisk sentralbyrå.</p></footer>
+<script>
+'use strict';
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MND=['januar','februar','mars','april','mai','juni','juli','august','september','oktober','november','desember'];
+const UKE=['søndag','mandag','tirsdag','onsdag','torsdag','fredag','lørdag'];
+const nr=(x,d=0)=>Number(x).toLocaleString('nb-NO',{maximumFractionDigits:d});
+const stor=s=>s?s[0].toUpperCase()+s.slice(1):'';
+const trygg=u=>/^https:\/\/([\w-]+\.)*(nb\.no|smk\.dk)\//.test(u||'')?u:'';
+const utc=iso=>new Date(iso+'T12:00:00Z');
+const tilIso=d=>d.toISOString().slice(0,10);
+const flytt=(iso,n)=>{const d=utc(iso);d.setUTCDate(d.getUTCDate()+n);return tilIso(d)};
+const idag=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
+const skriv=iso=>{const d=utc(iso);return `${d.getUTCDate()}. ${MND[d.getUTCMonth()]} ${d.getUTCFullYear()}`};
+
+const lager=new Map();
+function hent(u,opt){
+  const k=u+(opt?.body||'');
+  if(!lager.has(k)){
+    const c=new AbortController(),t=setTimeout(()=>c.abort(),25000);
+    const p=fetch(u,{...opt,signal:c.signal}).then(r=>{if(!r.ok)throw Error('svarte '+r.status);return r.json()}).finally(()=>clearTimeout(t));
+    p.catch(()=>lager.delete(k)); lager.set(k,p);
+  }
+  return lager.get(k);
+}
+
+const START=(()=>{const i=idag();let d=`${+i.slice(0,4)-50}${i.slice(4)}`;return d.endsWith('02-29')?d.replace('29','28'):d})();
+let S={dato:START,sted:{name:'Oslo',admin1:'Oslo',latitude:59.91273,longitude:10.74609,country_code:'NO'}};
+let runde=0,avisEtter=false;
+// Nyheten sto i avisen dagen etter når tredje felt er sant
+const FORSLAG=[['Freden','1945-05-08'],['Månelandingen','1969-07-21'],['Bobbysocks','1985-05-04',1],['Berlinmuren','1989-11-09',1],['Lillehammer-OL','1994-02-12',1],['Norge–Brasil','1998-06-23',1]];
+
+/* ---------- kalenderblad ---------- */
+function ukenr(d){const t=new Date(d);t.setUTCDate(t.getUTCDate()+4-(t.getUTCDay()||7));return Math.ceil(((t-Date.UTC(t.getUTCFullYear(),0,1))/864e5+1)/7)}
+function mane(d){const a=(((d-Date.UTC(2000,0,6,18,14))/864e5)%29.530588+29.530588)%29.530588;
+  const navn=a<1.5||a>28?'nymåne':a<6.4?'voksende månesigd':a<8.4?'første kvarter':a<13.3?'voksende måne':a<16.3?'fullmåne':a<21.1?'minkende måne':a<23.1?'siste kvarter':'minkende månesigd';
+  return {navn,del:(1-Math.cos(a/29.530588*2*Math.PI))/2,voks:a<14.77}}
+function maneSvg(m){const r=11,k=Math.abs(1-2*m.del)*r,stor=m.del>.5;
+  const ytre=m.voks?1:0,indre=(m.voks?stor:!stor)?1:0;
+  return `<svg viewBox="-13 -13 26 26" width="26" height="26" aria-hidden="true"><circle r="11" fill="#14213d"/><path d="M0 -${r}A${r} ${r} 0 0 ${ytre} 0 ${r}A${k} ${r} 0 0 ${indre} 0 -${r}" fill="#f6d77a"/><circle r="11" fill="none" stroke="#14213d"/></svg>`}
+function blad(){
+  const d=utc(S.dato),m=mane(d),son=d.getUTCDay()===0;
+  $('#blad').innerHTML=`<p class="mnd"><span>${stor(MND[d.getUTCMonth()])}</span><span>${d.getUTCFullYear()}</span></p>
+  <p class="tall${son?' son':''}">${d.getUTCDate()}</p><p class="dag${son?' son':''}">${stor(UKE[d.getUTCDay()])}</p>
+  <p class="navn" id="navn">&nbsp;</p>
+  <div class="fot"><span id="sol">Uke ${ukenr(d)}</span><span class="m">${maneSvg(m)} ${stor(m.navn)}</span></div>`;
+  $('#dato').textContent=skriv(S.dato);$('#sted').textContent=S.sted.name;
+  const n=Math.round((utc(idag())-d)/864e5);
+  $('#siden').textContent=n>0?`${nr(n)} dager siden`:n===0?'I dag':'Ikke kommet ennå';
+  $('#neste').disabled=S.dato>=idag();$('#forrige').disabled=S.dato<=TIDLIGST; document.title=`${skriv(S.dato)} – Dagen`;
+  try{history.replaceState(null,'',`#${S.dato}/${encodeURIComponent(S.sted.name)}`)}catch{/* forhåndsvisninger nekter */}
+  document.querySelectorAll('#forslag [data-dato]').forEach(k=>k.setAttribute('aria-pressed',k.dataset.dato===S.dato));
+}
+function riv(){const b=$('#blad'),k=b.cloneNode(true);k.removeAttribute('id');k.querySelectorAll('[id]').forEach(e=>e.removeAttribute('id'));k.setAttribute('aria-hidden','true');
+  k.classList.add('revet');b.parentNode.append(k);k.addEventListener('animationend',()=>k.remove());setTimeout(()=>k.remove(),1200)}
+
+/* ---------- vær ---------- */
+async function vaer(){
+  if(S.dato<'1940-01-01')return null;
+  const {latitude:a,longitude:b}=S.sted;
+  const j=await hent(`https://archive-api.open-meteo.com/v1/archive?latitude=${a}&longitude=${b}&start_date=${S.dato}&end_date=${S.dato}&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,snowfall_sum,sunrise,sunset,wind_speed_10m_max&hourly=temperature_2m,precipitation,cloud_cover&timezone=auto`);
+  const d=j.daily,h=j.hourly; if(d.temperature_2m_max?.[0]==null)return null;
+  const dagtid=h.cloud_cover.slice(7,20);
+  return {maks:d.temperature_2m_max[0],min:d.temperature_2m_min[0],regn:d.precipitation_sum[0],sno:d.snowfall_sum[0],vind:d.wind_speed_10m_max[0]/3.6,opp:d.sunrise[0]?.slice(11),ned:d.sunset[0]?.slice(11),t:h.temperature_2m,r:h.precipitation,sky:dagtid.reduce((x,y)=>x+y,0)/dagtid.length};
+}
+function slag(v){return v.sno>=.5?'sno':v.regn>=3?'regn':v.sky<35?'sol':v.vind>=12?'vind':'gra'}
+const HIMMEL={sno:'#d3dde6',regn:'#8fa0b2',sol:'#8dbce6',vind:'#9fb6c4',gra:'#aab7c2',ukjent:'#b9c3cc'};
+function vaerTekst(v){
+  const sky=v.sky<25?'Klart':v.sky<60?'Litt skyer':v.sky<85?'Mest skyet':'Overskyet';
+  const ned=v.sno>=.5?`${nr(v.sno)} cm snø`:v.regn<.2?'opphold':v.regn<2?`litt regn (${nr(v.regn,1)} mm)`:`${nr(v.regn)} mm regn`;
+  const vi=v.vind<5.5?'svak vind':v.vind<10.8?'frisk bris på det meste':v.vind<17.2?'kuling på det meste':'kraftig kuling eller mer';
+  return `${sky}, ${ned} og ${vi}.`}
+function visVaer(v){
+  const e=$('#vaer'); document.documentElement.style.setProperty('--himmel',HIMMEL[v?slag(v):'ukjent']);
+  if(!v){e.innerHTML=`<h2>Været i ${esc(S.sted.name)}</h2><p>${S.dato<'1940-01-01'?'Værarkivet starter i 1940, så denne dagen er ukjent.':'Værarkivet har ikke tall for denne dagen ennå.'}</p>`;return}
+  const t=v.t,lo=Math.min(...t),hi=Math.max(...t),sp=Math.max(hi-lo,4),X=i=>20+i*560/23,Y=x=>34+(hi-x)/sp*86;
+  const iH=t.indexOf(hi),iL=t.indexOf(lo),ank=i=>i<2?'start':i>21?'end':'middle';
+  const rm=Math.max(...v.r,1);
+  e.innerHTML=`<h2>Været i ${esc(S.sted.name)}</h2><p class="stort">${nr(v.min)} til ${nr(v.maks)} grader</p><p>${vaerTekst(v)}</p>
+  <svg viewBox="0 0 600 190" role="img" aria-label="Temperatur time for time, fra ${nr(lo)} til ${nr(hi)} grader">
+  ${v.r.map((r,i)=>r>0?`<rect x="${X(i)-8}" y="${160-Math.max(r/rm*40,2)}" width="16" height="${Math.max(r/rm*40,2)}" fill="#2f6db5" opacity=".55"/>`:'').join('')}
+  <path d="M${t.map((x,i)=>`${X(i).toFixed(1)} ${Y(x).toFixed(1)}`).join('L')}" fill="none" stroke="#14213d" stroke-width="3" stroke-linejoin="round"/>
+  ${[[iH,-12],[iL,24]].map(([i,dy])=>`<circle cx="${X(i)}" cy="${Y(t[i])}" r="5" fill="#14213d"/><text x="${X(i)}" y="${Y(t[i])+dy}" text-anchor="${ank(i)}">${nr(t[i])}°</text>`).join('')}
+  <line x1="20" x2="580" y1="160" y2="160" stroke="#14213d"/>${[0,6,12,18,23].map(i=>`<text x="${X(i)}" y="181" text-anchor="${ank(i)}">kl. ${String(i).padStart(2,'0')}</text>`).join('')}</svg>${v.regn>=.2?'<p class="liten">Linjen er temperaturen, søylene er regnet.</p>':''}`;
+  if($('#sol')&&v.opp)$('#sol').textContent=`Sol ${v.opp.replace(':','.')}–${v.ned.replace(':','.')}`;
+}
+
+/* ---------- aviser ---------- */
+function tittel(s){s=s.replace(/\([^)]*\)?/g,' ').replace(/\s+/g,' ').trim();const o=s.split(' ');
+  for(let n=Math.floor(o.length/2);n>0;n--){const a=o.slice(0,n).join(' ').toLowerCase().replace(/[^a-zæøå]/g,''),b=o.slice(-n).join(' ').toLowerCase().replace(/[^a-zæøå]/g,'');
+    if(a&&(a===b||(a.length>5&&a.slice(0,5)===b.slice(0,5)&&Math.abs(a.length-b.length)<3)))return o.slice(-n).join(' ')}
+  return s.replace(/ : .*/,'')}
+const avisUrl=(iso,ekstra='q=*',side=0)=>{const d=iso.replace(/-/g,'');return `https://api.nb.no/catalog/v1/items?${ekstra}&size=100&page=${side}&filter=mediatype:aviser&filter=date:[${d}%20TO%20${d}]`};
+async function aviser(iso){
+  const a=await hent(avisUrl(iso));let it=a._embedded?.items||[];const tot=a.page?.totalElements||0;
+  if(tot>100)it=it.concat((await hent(avisUrl(iso,'q=*',1)))._embedded?.items||[]);
+  const sett=new Set();
+  const alle=it.map(i=>({id:i.id,navn:tittel(i.metadata?.title||'Uten navn'),by:i.metadata?.geographic?.city||'',fylke:i.metadata?.geographic?.county||'',apen:i.accessInfo?.accessAllowedFrom==='EVERYWHERE'&&(i.accessInfo.isPublicDomain||/^(ccby|cc0|publicdomain)/i.test(i.accessInfo.license||'')),bilde:trygg(i._links?.thumbnail_large?.href)}));
+  const apne=alle.filter(x=>x.apen&&x.bilde&&!sett.has(x.navn)&&sett.add(x.navn)).sort((x,y)=>x.navn.localeCompare(y.navn,'nb'));
+  return {iso,tot,apne};
+}
+function lokal(l){const s=S.sted,n=s.name.toLowerCase();
+  const finn=f=>l.find(f);
+  return finn(x=>x.by.toLowerCase()===n&&x.navn.toLowerCase().startsWith(n.slice(0,5)))||finn(x=>x.by.toLowerCase()===n)||finn(x=>x.navn.toLowerCase().includes(n))||finn(x=>s.admin1&&x.fylke===s.admin1)||finn(x=>x.by==='Oslo')||l[0]}
+let A=null;
+async function hentAvis(){let a;const dato=S.dato,etter=avisEtter;for(let i=0;i<4;i++){const d=flytt(dato,etter?i+1:-i);if(d>idag())break;a=await aviser(d);if(a.apne.length)return a}return null}
+function visAvis(valgt){
+  const e=$('#avis');
+  if(!A){e.innerHTML='<p class="tom">Ingen aviser fra denne dagen er åpne på nett. De nyeste og de aller eldste årgangene mangler ofte.</p>';$('#sokboks').hidden=true;return}
+  const a=valgt||lokal(A.apne);
+  e.innerHTML=`<a href="https://www.nb.no/items/${encodeURIComponent(a.id)}" target="_blank" rel="noopener"><img src="${esc(a.bilde.replace('/full/0,200/','/full/0,1200/'))}" alt="Forsiden av ${esc(a.navn)} ${skriv(A.iso)}"></a>`;
+  const im=e.querySelector('img');im.onerror=()=>{e.innerHTML=`<p class="tom">Forsiden lot seg ikke hente. <a href="https://www.nb.no/items/${encodeURIComponent(a.id)}" target="_blank" rel="noopener">Åpne ${esc(a.navn)} hos Nasjonalbiblioteket</a></p>`};
+  $('#avisvalg').innerHTML=`<label for="velg">Forside</label> <select id="velg">${A.apne.map(x=>`<option value="${esc(x.id)}"${x.id===a.id?' selected':''}>${esc(x.navn)}</option>`).join('')}</select>${A.iso!==S.dato?`<span>fra ${skriv(A.iso)}, ${A.iso>S.dato?'første avis etter dagen':'siste avis før dagen'}</span>`:''}`;
+  $('#velg').onchange=ev=>visAvis(A.apne.find(x=>x.id===ev.target.value));
+  $('#sokboks').hidden=false; $('#avisdato').textContent=skriv(A.iso); $('#soksvar').textContent='';
+}
+async function sok(ev){ev.preventDefault();const q=$('#ord').value.trim().replace(/["\\]/g,'');if(!q||!A)return;const min=runde,ut=$('#soksvar');ut.textContent='Leter …';
+  try{const j=await hent(avisUrl(A.iso,'q='+encodeURIComponent('"'+q+'"')+'&searchType=FULL_TEXT_SEARCH'));if(min!==runde)return;
+    const n=j.page?.totalElements||0,treff=new Set((j._embedded?.items||[]).map(i=>i.id)),l=A.apne.filter(x=>treff.has(x.id));
+    ut.innerHTML=n?`<strong>${n} av ${A.tot}</strong> aviser skrev «${esc(q)}».`+(l.length?` Les for eksempel ${l.slice(0,3).map(x=>`<a target="_blank" rel="noopener" href="https://www.nb.no/items/${encodeURIComponent(x.id)}?searchText=${encodeURIComponent(q)}">${esc(x.navn)}</a>`).join(', ')}.`:''):`Ingen av de ${A.tot} avisene skrev «${esc(q)}».`;
+  }catch(e){ut.textContent='Søket svarte ikke. Prøv igjen.'}}
+
+/* ---------- maleri ---------- */
+const arstid=m=>m<2||m===11?['vinter','vinter']:m<5?['forår','vår']:m<8?['sommer','sommer']:['efterår','høst'];
+async function maleri(v){
+  const ar=arstid(utc(S.dato).getUTCMonth()),s=v?slag(v):'gra';
+  const valg={sno:['sne','det snødde'],regn:['regn','det regnet'],sol:['solskin','solen skinte'],vind:['blæst','det blåste']}[s];
+  for(const [ord,hvorfor] of [valg,[ar[0],`det var ${ar[1]}`]].filter(Boolean)){
+    const j=await hent(`https://api.smk.dk/api/v1/art/search/?keys=${encodeURIComponent(ord)}&filters=[public_domain:true],[has_image:true],[object_names:maleri]&offset=0&rows=100`);
+    const l=(j.items||[]).filter(i=>i.image_thumbnail&&i.image_width>=i.image_height*.95&&(i.titles||[]).some(t=>(t.title||'').toLowerCase().includes(ord)));
+    if(l.length){const d=utc(S.dato),i=l[(d.getUTCDate()*7+d.getUTCFullYear())%l.length];
+      return {bilde:trygg(i.image_thumbnail),t:i.titles.find(t=>t.title.toLowerCase().includes(ord)).title,k:i.artist?.[0]||'Ukjent',ar:i.production_date?.[0]?.period||'',url:trygg(i.frontend_url),hvorfor}}
+  } return null}
+function visMaleri(m){const e=$('#maleri');if(!m||!m.bilde){e.innerHTML='<p>Fant ikke noe maleri som passer.</p>';return}
+  e.innerHTML=`<figure><img src="${esc(m.bilde)}" alt="${esc(m.t)}, maleri av ${esc(m.k)}"><figcaption><strong>${esc(m.t)}</strong><br>${esc(m.k)}${m.ar?', '+esc(m.ar):''}<br>Valgt fordi ${m.hvorfor}. ${m.url?`<a href="${esc(m.url)}" target="_blank" rel="noopener">Se det hos SMK</a>`:''}</figcaption></figure>`}
+
+/* ---------- ord ---------- */
+const ORD='telegram,telefaks,diskett,kassettspiller,personsøker,mobiltelefon,internett,hjemmeside,nettside,cd-rom,smarttelefon,emneknagg,selfie,podkast,strømmetjeneste,grammofon,dampskip,drosje,husmor,frøken,tjenestepike,skrivemaskin,fjernsyn,radio,vaskemaskin,kjøleskap,flyplass,drabantby,charterreise,yuppie,aerobic,datamaskin,videospiller,walkman,dvd,sms,chatte,blogg,facebook,e-post,globalisering,klimakrise,bærekraft,oljekrise,miljøvern,atomvåpen,rasjonering,sushi,taco,pizza,hybel,bedehus,arbeiderklasse,likestilling,pappapermisjon,elbil,pandemi,satellitt,romfart,jernteppe'.split(',');
+async function ordene(){
+  const bol=[];for(let i=0;i<ORD.length;i+=10)bol.push(hent(`https://api.nb.no/dhlab/nb_ngram/ngram/query?terms=${encodeURIComponent(ORD.slice(i,i+10).join(','))}&lang=nob&smooth=1&corpus=bok`));
+  const r=(await Promise.allSettled(bol)).filter(x=>x.status==='fulfilled').flatMap(x=>x.value||[]);if(!r.length)throw Error('tomt');
+  return r.map(w=>{const m=new Map(w.values.map(v=>[+v.x,v.y])),y=[];for(let a=1900;a<=2025;a++)y.push(((m.get(a-1)||0)+(m.get(a)||0)+(m.get(a+1)||0))/(a===2025?2:3));
+    const maks=Math.max(...y);return {ord:w.key,y,maks,topp:1900+y.indexOf(maks)}}).filter(w=>w.maks>0)}
+function visOrd(W){
+  const ar=+S.dato.slice(0,4),e=$('#ordene');if(ar<1900||ar>2025){e.innerHTML='<p>Ordkurvene dekker 1900 til 2025.</p>';return}
+  const n=w=>w.y[ar-1900]/w.maks, slår=w=>1900+w.y.findIndex(x=>x>.25*w.maks);
+  const topp=W.filter(w=>n(w)>.8).sort((a,b)=>Math.abs(a.topp-ar)-Math.abs(b.topp-ar)||n(b)-n(a))[0];
+  const ned=W.filter(w=>w!==topp&&w.topp<ar-7&&n(w)<.7&&n(w)>.1).sort((a,b)=>b.topp-a.topp)[0];
+  const snart=W.filter(w=>n(w)<.06&&slår(w)>ar).sort((a,b)=>slår(a)-slår(b))[0];
+  const kurve=w=>{const x=i=>i/125*300,y=v=>62-v/w.maks*52,i=ar-1900;return `<svg viewBox="0 0 300 84" role="img" aria-label="Bruken av ${esc(w.ord)} fra 1900 til 2025, med topp i ${w.topp}"><path d="M0 62L${w.y.map((v,i)=>`${x(i).toFixed(1)} ${y(v).toFixed(1)}`).join('L')}L300 62Z" fill="#14213d" opacity=".16"/><path d="M${w.y.map((v,i)=>`${x(i).toFixed(1)} ${y(v).toFixed(1)}`).join('L')}" fill="none" stroke="#14213d" stroke-width="2"/><line x1="${x(i)}" x2="${x(i)}" y1="4" y2="62" stroke="#b8481a" stroke-width="2"/><circle cx="${x(i)}" cy="${y(w.y[i])}" r="5" fill="#b8481a"/><text x="${Math.min(Math.max(x(i),16),284)}" y="80" text-anchor="middle">${ar}</text></svg>`};
+  const k=[[topp,'I vinden',w=>Math.abs(w.topp-ar)<2?'Ordet var på toppen akkurat da.':`Nær toppen, som kom i ${w.topp}.`],[ned,'På vei ut',w=>`Toppet i ${w.topp}.`],[snart,'Nesten ukjent',w=>`Slo gjennom rundt ${slår(w)}.`]].filter(x=>x[0]);
+  e.innerHTML=k.map(([w,h,f])=>`<div><h3>${esc(w.ord)}</h3><p>${h}. ${f(w)}</p>${kurve(w)}</div>`).join('')}
+
+/* ---------- verden ---------- */
+const wiki=t=>hent(`https://no.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&titles=${encodeURIComponent(t)}&format=json&origin=*`).then(j=>Object.values(j.query?.pages||{})[0]?.extract||'');
+function deler(t){const o={};let h='';for(const l of t.split('\n')){const m=l.match(/^=+\s*(.+?)\s*=+$/);if(m)h=m[1];else if(l.trim())(o[h]??=[]).push(l.trim())}return o}
+function hendelserIAr(t,iso=S.dato){const d=utc(iso),ar=d.getUTCFullYear(),ut=[],M=MND.join('|');let med=false,apen=false;
+  for(const l of t.split('\n')){const h=l.match(/^(=+)\s*([^=]+?)\s*=+$/);if(h){apen=false;if(h[1].length===2)med=/hendels|begivenhet|idrett/i.test(h[2]);continue}if(!med||!l.trim())continue;
+    const m=l.match(new RegExp(`^(\\d+)\\.(?:\\s*(${M}))?(?:\\s*[–-]\\s*(\\d+)\\.\\s*(${M}))?\\s*[–—:-]\\s*(.*)$`));
+    if(!m||!(m[2]||m[4])){if(apen)ut.push({t:l.trim(),lang:false});continue}
+    const a=Date.UTC(ar,MND.indexOf(m[2]||m[4]),+m[1],12),b=m[3]?Date.UTC(ar,MND.indexOf(m[4]||m[2]),+m[3],12):a,treff=a<=+d&&+d<=b;
+    apen=treff&&!m[5].trim();if(treff&&m[5].trim())ut.push({t:m[5].trim(),lang:b>a})}
+  return ut}
+const sparql=q=>hent('https://query.wikidata.org/sparql?format=json&query='+encodeURIComponent(q)).then(j=>j.results.bindings);
+const NAVN='SERVICE wikibase:label { bd:serviceParam wikibase:language "nb,no,nn,sv,da,en". }';
+async function prisindeks(){if(S.dato<'1979-01-01')return null;
+  const q=sel=>hent('https://data.ssb.no/api/v0/no/table/03013/',{method:'POST',body:JSON.stringify({query:[{code:'Konsumgrp',selection:{filter:'item',values:['TOTAL']}},{code:'ContentsCode',selection:{filter:'item',values:['KpiIndMnd']}},{code:'Tid',selection:sel}],response:{format:'json-stat2'}})});
+  const [a,b]=await Promise.all([q({filter:'item',values:[S.dato.slice(0,4)+'M'+S.dato.slice(5,7)]}),q({filter:'top',values:['1']})]);
+  const p=Object.keys(b.dimension.Tid.category.index)[0];if(!a.value?.[0]||!b.value?.[0])return null;return {x:b.value[0]/a.value[0]*100,mnd:`${MND[+p.slice(5)-1]} ${p.slice(0,4)}`}}
+async function verden(){
+  const d=utc(S.dato),ar=d.getUTCFullYear(),dm=`${d.getUTCDate()}. ${MND[d.getUTCMonth()]}`,iso=S.dato;
+  const ok=p=>p.then(x=>x,()=>null);
+  const [aar,dag,fodt,stat,kpi]=await Promise.all([ok(wiki(String(ar))),ok(wiki(dm)),
+    ok(sparql(`SELECT ?p ?pLabel ?pDescription ?l WHERE { ?p wdt:P569 "${iso}T00:00:00Z"^^xsd:dateTime; wikibase:sitelinks ?l. ${NAVN} } ORDER BY DESC(?l) LIMIT 4`)),
+    ok(sparql(`SELECT ?p ?pLabel WHERE { wd:Q20 p:P6 ?s. ?s ps:P6 ?p; pq:P580 ?a. OPTIONAL{?s pq:P582 ?b} FILTER(?a<="${iso}"^^xsd:dateTime && (!BOUND(?b)||?b>"${iso}"^^xsd:dateTime)) ${NAVN} } LIMIT 1`)),ok(prisindeks())]);
+  const D=dag?deler(dag):{},finn=r=>Object.entries(D).find(([k])=>r.test(k))?.[1]||[];
+  return {aar:aar?hendelserIAr(aar):[],navnedag:finn(/^navnedag/i)[0],hist:[...finn(/^norsk historie/i),...finn(/^historie/i)].filter(l=>!l.startsWith(String(ar))),
+    fodt:(fodt||[]).filter(b=>!/^Q\d+$/.test(b.pLabel.value)).map(b=>b.pLabel.value),stat:stat?.[0]?.pLabel?.value,kpi,alt:!!(aar||dag||fodt||stat||kpi)}}
+function visVerden(v){
+  if(v.navnedag)$('#navn').textContent=v.navnedag.replace(/\.$/,'').replace(/, ([^,]+)$/,' og $1');
+  if(!v.alt)throw Error('tomt');
+  const r=[];const p=(a,b)=>r.push(`<dt>${a}</dt><dd>${b}</dd>`);
+  v.aar.slice(0,3).forEach(x=>p(x.lang?'Pågikk':'Skjedde',esc(x.t)));
+  if(v.stat)p('Statsminister',esc(v.stat));
+  if(v.kpi)p('100 kroner',`var verdt like mye som ${nr(v.kpi.x)} kroner i ${v.kpi.mnd}.`);
+  if(v.fodt.length)p('Født denne dagen',esc(v.fodt.join(', ')));
+  v.hist.slice(0,2).forEach(l=>{const m=l.match(/^(\d{3,4})\s*[–—-]\s*(.+)/);if(m)p(`Samme dag i ${m[1]}`,esc(m[2]))});
+  $('#verden').innerHTML=r.length?`<dl>${r.join('')}</dl>`:'<p>Ingenting registrert om denne dagen.</p>'}
+
+/* ---------- styring ---------- */
+async function last(){
+  const min=++runde,ny=()=>min===runde;blad();A=null;$('#sokboks').hidden=true;$('#avisvalg').textContent='';
+  $('#avis').innerHTML='<p class="tom">Leter i avisarkivet …</p>';for(const i of ['#vaer','#maleri','#ordene','#verden'])$(i).innerHTML='<p class="venter">Henter …</p>';
+  const feil=i=>e=>{console.warn(i,e);if(ny())$(i).innerHTML='<p>Kilden svarte ikke. <button type="button" class="lenke" data-igjen>Prøv igjen</button></p>'};
+  const v=vaer().catch(e=>{feil('#vaer')(e);return undefined});
+  await Promise.allSettled([
+    v.then(x=>{if(ny()&&x!==undefined)visVaer(x)}).catch(feil('#vaer')),
+    v.then(maleri).then(m=>{if(ny())visMaleri(m)}).catch(feil('#maleri')),
+    hentAvis().then(a=>{if(ny()){A=a;visAvis()}}).catch(feil('#avis')),
+    ordene().then(w=>{if(ny())visOrd(w)}).catch(feil('#ordene')),
+    verden().then(x=>{if(ny())visVerden(x)}).catch(feil('#verden'))]);
+  if(!ny())return;document.body.dataset.klar=S.dato;
+  $('#uten').hidden=document.querySelectorAll('main [data-igjen]').length<5;
+}
+async function steder(n){const j=await hent(`https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(n)}&count=10&language=nb`);const l=j.results||[];return [...l.filter(x=>x.country_code==='NO'),...l.filter(x=>x.country_code!=='NO')]}
+const finnSted=n=>steder(n).then(l=>l[0]);
+
+/* ---------- velg dato ---------- */
+let V={ar:2000,mnd:0};
+const TIDLIGST='1800-01-01';
+function lesDato(s){s=s.trim().toLowerCase();let m=s.match(/^(\d{4})-(\d{1,2})-(\d{1,2})$/),d;
+  if(m)d=[m[1],m[2],m[3]];
+  else if((m=s.match(/^(\d{1,2})[. /-]+(\d{1,2})[. /-]+(\d{4})$/)))d=[m[3],m[2],m[1]];
+  else if((m=s.match(/^(\d{1,2})\.?\s*([a-zæøå]{3,})\.?\s*(\d{4})$/))){const i=MND.findIndex(x=>x.startsWith(m[2]));if(i<0)return null;d=[m[3],i+1,m[1]]}
+  else return null;
+  const iso=`${d[0]}-${String(d[1]).padStart(2,'0')}-${String(d[2]).padStart(2,'0')}`,t=utc(iso);
+  return !isNaN(t)&&tilIso(t)===iso?iso:null}
+function tegnVelger(){const na=idag(),ar=V.ar,mn=V.mnd,M2=x=>String(x+1).padStart(2,'0');
+  $('#ar').value=ar;$('#skyv').value=ar;
+  $('#mnder').innerHTML=MND.map((m,i)=>`<button type="button" data-m="${i}" aria-label="${m}" aria-pressed="${i===mn}"${`${ar}-${M2(i)}-01`>na?' disabled':''}>${m.slice(0,3)}</button>`).join('');
+  const forste=(new Date(Date.UTC(2000,mn,1)).setUTCFullYear(ar)),tom=(new Date(forste).getUTCDay()+6)%7,ant=new Date(new Date(Date.UTC(2000,mn+1,0)).setUTCFullYear(ar,mn+1,0)).getUTCDate();
+  $('#dager').innerHTML=['ma','ti','on','to','fr','lø','sø'].map(x=>`<span>${x}</span>`).join('')+'<i></i>'.repeat(tom)+Array.from({length:ant},(_,i)=>{const iso=`${ar}-${M2(mn)}-${String(i+1).padStart(2,'0')}`;return `<button type="button" data-d="${iso}" aria-label="${skriv(iso)}" aria-pressed="${iso===S.dato}"${iso>na?' disabled':''}>${i+1}</button>`}).join('')}
+const paneler=[['#dato','#datopanel'],['#sted','#stedpanel']];
+function lukk(fokus){for(const [k,p] of paneler){if(!$(p).hidden&&fokus)$(k).focus();$(p).hidden=true;$(k).setAttribute('aria-expanded','false')}}
+function apne(k,p,f){const var_=!$(p).hidden;lukk();if(var_)return;$(p).hidden=false;$(k).setAttribute('aria-expanded','true');f()}
+function gaTil(iso,etter=false){avisEtter=etter;S.dato=iso;last()}
+$('#dato').onclick=()=>apne('#dato','#datopanel',()=>{V={ar:+S.dato.slice(0,4),mnd:+S.dato.slice(5,7)-1};$('#skriv').value='';$('#feil').textContent='';$('#skyv').max=$('#ar').max=idag().slice(0,4);tegnVelger();$('#skriv').focus()});
+const settAr=x=>{const maks=+idag().slice(0,4);V.ar=Math.min(Math.max(Math.round(x)||V.ar,1800),maks);tegnVelger()};
+$('#ar').onchange=e=>settAr(+e.target.value);$('#skyv').oninput=e=>settAr(+e.target.value);
+$('#arned').onclick=()=>settAr(V.ar-1);$('#aropp').onclick=()=>settAr(V.ar+1);
+$('#mnder').onclick=e=>{const k=e.target.closest('[data-m]');if(k){V.mnd=+k.dataset.m;tegnVelger();$(`#mnder [data-m="${V.mnd}"]`).focus()}};
+$('#dager').onclick=e=>{const k=e.target.closest('[data-d]');if(k){lukk(true);gaTil(k.dataset.d)}};
+$('#skrivform').onsubmit=e=>{e.preventDefault();const d=lesDato($('#skriv').value);
+  if(!d||d<TIDLIGST||d>idag()){$('#feil').textContent=d?'Velg en dato mellom 1800 og i dag.':'Skriv datoen som 21.7.1969 eller 21. juli 1969.';return}lukk(true);gaTil(d)};
+
+/* ---------- velg sted ---------- */
+let sokTid,treffListe=[],sokNr=0;
+$('#sted').onclick=()=>apne('#sted','#stedpanel',()=>{$('#stedsok').value='';$('#steder').innerHTML='';treffListe=[];$('#stedsok').focus()});
+async function sokSted(){const n=$('#stedsok').value.trim(),nr=++sokNr;if(n.length<2){treffListe=[];$('#steder').innerHTML='';return}
+  try{const l=await steder(n);if(nr!==sokNr)return;treffListe=l.slice(0,6);
+    $('#steder').innerHTML=treffListe.length?treffListe.map((x,i)=>`<li><button type="button" data-i="${i}"><b>${esc(x.name)}</b> ${esc([x.admin1!==x.name&&x.admin1,x.country_code!=='NO'&&x.country].filter(Boolean).join(', '))}</button></li>`).join(''):`<li>Fant ikke «${esc(n)}». Prøv nærmeste by.</li>`;
+  }catch{if(nr===sokNr){treffListe=[];$('#steder').innerHTML='<li>Stedssøket svarte ikke. Prøv igjen.</li>'}}}
+const velgSted=x=>{S.sted=x;lukk(true);last()};
+$('#stedsok').oninput=()=>{clearTimeout(sokTid);sokTid=setTimeout(sokSted,220)};
+$('#stedform').onsubmit=async e=>{e.preventDefault();clearTimeout(sokTid);await sokSted();if(treffListe[0])velgSted(treffListe[0])};
+$('#steder').onclick=e=>{const k=e.target.closest('[data-i]');if(k)velgSted(treffListe[+k.dataset.i])};
+document.addEventListener('pointerdown',e=>{if(!e.target.closest('.felt'))lukk()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lukk(true);
+  if((e.key==='ArrowLeft'||e.key==='ArrowRight')&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!e.shiftKey&&!e.target.closest('input,select,.panel')){const k=$(e.key==='ArrowLeft'?'#forrige':'#neste');if(!k.disabled)k.click()}});
+$('#neste').onclick=()=>{riv();avisEtter=false;S.dato=flytt(S.dato,1);last()};
+$('#forrige').onclick=()=>{avisEtter=false;S.dato=flytt(S.dato,-1);last()};
+$('#forslag').innerHTML=FORSLAG.map(([n,d,e])=>`<button type="button" data-dato="${d}"${e?' data-etter':''} title="${skriv(d)}">${n} <span>${d.slice(0,4)}</span></button>`).join('')+'<button type="button" data-tilfeldig>Tilfeldig dag</button>';
+$('#forslag').onclick=e=>{const k=e.target.closest('button');if(!k)return;
+  if('tilfeldig' in k.dataset){const a=+utc('1945-01-01'),z=+utc('2005-12-31');avisEtter=false;S.dato=tilIso(new Date(a+Math.floor(Math.random()*((z-a)/864e5+1))*864e5))}
+  else{avisEtter='etter' in k.dataset;S.dato=k.dataset.dato}
+  last()};
+$('#sokform').addEventListener('submit',sok);
+document.addEventListener('click',e=>{if(e.target.matches('[data-igjen]'))last()});
+(async()=>{let h='';try{h=decodeURIComponent(location.hash)}catch{}const m=h.match(/^#(\d{4}-\d\d-\d\d)\/(.+)$/);if(m&&!isNaN(utc(m[1]))&&m[1]<=idag()&&m[1]>=TIDLIGST){S.dato=m[1];if(m[2]!==S.sted.name){const s=await finnSted(m[2]).catch(()=>null);if(s)S.sted=s}}last()})();
+</script>
+<!-- besøksmåler -->
+<script>
+/* Besøksmåler (2026-10-03) → egen Worker, samme personvernmønster som web-vitals: ingen cookies,
+   ingen id, ingen IP lagres. Egen trafikk: åpne evers.no/?nostats én gang per nettleser
+   (huskes lokalt); ?stats=on slår måling på igjen. Oversikt: finance-proxy /stats (privat). */
+(function(){try{
+var q=location.search,ls=null;try{ls=window.localStorage}catch(e){}
+if(ls){try{if(/[?&]nostats\b/.test(q))ls.setItem('ve-nostats','1');else if(/[?&]stats=on\b/.test(q))ls.removeItem('ve-nostats');if(ls.getItem('ve-nostats'))return}catch(e){}}
+if(navigator.webdriver||!navigator.sendBeacon)return;
+var h=function(x){return x.replace(/^www\./,'')},ref=document.referrer,r='',ext=0;
+if(ref){try{var u=new URL(ref);if(h(u.hostname)!==h(location.hostname)){r=h(u.hostname);ext=1}}catch(e){}}
+var m=q.match(/[?&]ref=([\w-]{1,32})/);
+var b=JSON.stringify({p:''+location.pathname,r:r,e:(!ref||ext)?1:0,s:m?m[1]:''});
+var send=function(){try{navigator.sendBeacon('https://finance-proxy.valiantevers1809.workers.dev/hit',new Blob([b],{type:'text/plain'}))}catch(e){}};
+if(document.prerendering)document.addEventListener('prerenderingchange',send,{once:true});else send();
+}catch(e){}})();
+</script>
+</body></html>
