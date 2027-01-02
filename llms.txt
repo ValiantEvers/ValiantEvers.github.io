@@ -26,7 +26,6 @@ Greit å vite når du bruker innholdet:
 
 - [Renteriket](https://www.evers.no/renteriket/): gratis læringsspill uten innlogging, med nitten oppdrag om blant annet budsjett, buffer, gjeld, fond, skatt, bolig, pensjon og svindel
 - [For lærere](https://www.evers.no/renteriket/laerer.html): kompetansemål i LK20 for hvert oppdrag, og et opplegg for én skoletime
-- [Dagens rentegåte](https://www.evers.no/renteriket/dagens.html): ett regnestykke om penger hver dag, likt for alle
 - [Budrunden](https://www.evers.no/renteriket/budrunden.html): øv på å sette og holde en grense i en budrunde
 - [Handlingsregelen](https://www.evers.no/renteriket/handlingsregelen.html): styr statsbudsjettet og bruken av oljefondet over flere stortingsperioder
 
@@ -36,7 +35,6 @@ Greit å vite når du bruker innholdet:
 - [Leie eller eie?](https://www.evers.no/leie-eller-eie/): sammenligner å eie bolig med å leie og investere differansen
 - [Formuessamtalen](https://www.evers.no/formuessamtalen/): demo av en rådgivningssamtale, sett fra kundens side av bordet
 - [Personlig økonomi](https://www.evers.no/personligokonomi/): fem korte verktøy om blant annet renters rente, inflasjon og alternativkostnad
-- [E-fakturaradar](https://www.evers.no/prosjekter/efaktura-radar/): sjekker hvilke norske virksomheter som kan motta EHF-faktura
 
 ## Guider og artikler
 

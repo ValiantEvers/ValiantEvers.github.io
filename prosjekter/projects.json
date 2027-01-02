@@ -22,6 +22,49 @@
     "synlig": true
   },
   {
+    "slug": "dagen",
+    "tittel": "Dagen",
+    "beskrivelse": "Velg en hvilken som helst dato og se hvordan den var: avisforsiden, været, et maleri, ordene folk brukte og hva som skjedde i verden.",
+    "kategori": "Verktøy",
+    "status": "live",
+    "url": "/dagen/",
+    "bilde": "screenshots/dagen.webp",
+    "ikon": "📅",
+    "tags": [
+      "historie",
+      "aviser",
+      "vær"
+    ],
+    "opprettet": "2027-01-01",
+    "sist_oppdatert": "2027-01-02",
+    "synlig": true,
+    "i18n": {
+      "title": "dagenTitle",
+      "desc": "dagenDesc"
+    }
+  },
+  {
+    "slug": "quinze",
+    "tittel": "Quinze",
+    "beskrivelse": "Fransk på et kvarter om dagen, på mellomnivå: repeter, lytt, snakk, skriv og les. Med ekte togopprop fra Belgia og dagens nyheter på fransk.",
+    "kategori": "Verktøy",
+    "status": "live",
+    "url": "/quinze/",
+    "bilde": "screenshots/quinze.webp",
+    "ikon": "🇫🇷",
+    "tags": [
+      "fransk",
+      "språk"
+    ],
+    "opprettet": "2027-01-01",
+    "sist_oppdatert": "2027-01-02",
+    "synlig": true,
+    "i18n": {
+      "title": "quinzeTitle",
+      "desc": "quinzeDesc"
+    }
+  },
+  {
     "slug": "efaktura-radar",
     "tittel": "E-fakturaradar",
     "beskrivelse": "Åpent verktøy som sjekker hvilke norske virksomheter som faktisk kan motta EHF-faktura, mot Peppol SML og SMP – uten API-nøkkel. Bygget i forkant av e-fakturaplikten i bokføringsloven, med to funn underveis: 82 % av selskapene i stikkprøven var allerede registrert, og ELMA er ikke hele Peppol.",
@@ -39,7 +82,7 @@
     ],
     "opprettet": "2026-07-28",
     "sist_oppdatert": "2026-07-28",
-    "synlig": true
+    "synlig": false
   },
   {
     "slug": "formuessamtalen",

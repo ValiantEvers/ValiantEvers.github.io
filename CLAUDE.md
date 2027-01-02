@@ -70,7 +70,7 @@ dialog or a keyboard shortcut on the homepage.
 
 ## Status of the pages
 
-- Taken down or retired, kept so old links work: `aksjeskatt/` (stub, stays down until Valiant says otherwise),
+- Taken down or retired, kept so old links work: `aksjeskatt/` and `prosjekter/efaktura-radar/` (stubs, stay down until Valiant says otherwise),
   `rekrutterer/`, `jobs/`. `nb-watch/` is frozen: its data no longer updates.
 - `wc2026`, `renteriket`, `cars` and `paul` are separate repos served under evers.no, not folders here.
 - `fra-null-til-investor/`, `2/` and `3/` are three parts of one series. All stay live.
