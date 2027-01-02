@@ -36,7 +36,6 @@ export default [
       "vendor/**",
       "fonts/**",
       "docs/**",
-      "covers/**",
       "scripts/**",
       "travel/**",
       "**/*.min.js",

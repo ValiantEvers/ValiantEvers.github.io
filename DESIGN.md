@@ -326,7 +326,7 @@ Background appears on scroll via `nav.scrolled` rule: `rgba(225,231,255,.72)` wi
 See *Homepage 2026-10* above. In short:
 
 - Hero: name (Newsreader 400, up to 112px) + lead with links to two projects + two quiet `.btn-q`. The one `.btn` on the page belongs to the large project. Portrait (`profile.jpg`, 576×720) in the third column, 4:5 at every width (Valiant 2026-12-25), so the comic in the medieval photo is not cut. Above 900px it hangs down beside the «Utvalgte prosjekter» heading (`margin-bottom:-45%`), so it does not push the projects down. No scroll hint.
-- Numbered section labels `01`–`04`, in this order: Prosjekter → Om meg (with two timeline rows + the link to `/cv` in the third column) → Personlig (bilder, reisekart, bibliotek, videoer) → Kontakt. The old addresses still land: `#forskning` on the thesis project, `#erfaring`, `#cv` and `#sertifiseringer` in Om meg.
+- Numbered section labels `01`–`04`, in this order: Prosjekter → Om meg (with two timeline rows + the link to `/cv` in the third column) → Personlig (bilder, reisekart, videoer) → Kontakt. The old addresses still land: `#forskning` on the thesis project, `#erfaring`, `#cv` and `#sertifiseringer` in Om meg. Under Prosjekter: Renteriket first, then Dagen (a calendar leaf that turns to the date typed in its field), Quinze and Klima, then a plain two-column index for the rest.
 - Scroll landing is set in one place: `scroll-padding-top` on `html`, minus the section's own top padding. Menu, palette and `/#` links land alike.
 - Navy footer with the hidden-ish links (Letterboxd, GARMIN, 🚗) and the 🥚 egg badge.
 

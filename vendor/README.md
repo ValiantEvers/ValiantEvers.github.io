@@ -53,7 +53,7 @@ Attribusjonskravet gjelder grafikken, og oppfylles av denne fila.
 
 Settet er ikke komplett Twemoji: det er nøyaktig de 67 ikonene `index.html`
 faktisk bruker, beregnet ved å kjøre `twemoji.parse()` fra selve biblioteket
-over `index.html` (og over `books.json`/`strava.json`, som hentes og rendres —
+over `index.html` (og over `strava.json`, som hentes og rendres —
 de ga null ekstra). Legger du til en ny emoji i en tekst på forsiden, må SVG-en
 lastes ned hit, ellers blir det et brutt bilde. `twemoji.parse()` kalles med
 `base:'/vendor/twemoji/'` — uten den henter biblioteket ikonene fra jsDelivr
